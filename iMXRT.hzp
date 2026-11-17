@@ -635,6 +635,7 @@
       </folder>
       <file file_name="targets/iMXRT/iMXRT1180_Target.js" />
       <file file_name="targets/iMXRT/iMXRT600_Target.js" />
+      <file file_name="targets/iMXRT/iMXRT700_Target.js" />
       <file file_name="targets/iMXRT/iMXRT_Helper.js" />
       <file file_name="targets/iMXRT/iMXRT_Target.js" />
       <file file_name="targets/iMXRT/placement_flexspi.xml" />

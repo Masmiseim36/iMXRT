@@ -10,19 +10,22 @@
 	<MemorySegment name="FlexSPI2Alias_NS"  start="$(FlexSPI2AliasSTART_NS:0x02000000)" size="$(FlexSPI2AliasSIZE_NS:0x04000000)" access="ReadOnly"/> <!-- Not Secure -->
 	<MemorySegment name="FlexSPI2Alias"     start="$(FlexSPI2AliasSTART:0x12000000)"    size="$(FlexSPI2AliasSIZE:0x04000000)"    access="ReadOnly"/> <!-- Secure -->
 
-	<MemorySegment name="OCRAM"             start="$(OCRAMSTART:0x20480000)"            size="$(OCRAMSIZE:0x000C0000)"/>     <!-- OCRAM 1+2 combined -->
-	<MemorySegment name="OCRAM1"            start="$(OCRAM1START:0x20480000)"           size="$(OCRAM1SIZE:0x00080000)"/>    <!-- OCRAM1 -->
-	<MemorySegment name="OCRAM2"            start="$(OCRAM2START:0x20500000)"           size="$(OCRAM2SIZE:0x00040000)"/>    <!-- OCRAM2 -->
+	<MemorySegment name="OCRAM_NS"          start="$(OCRAMSTART_NS:0x20480000)"         size="$(OCRAMSIZE_NS:0x000C0000)"/>   <!-- OCRAM 1+2 combined -->
+	<MemorySegment name="OCRAM"             start="$(OCRAMSTART:0x30480000)"            size="$(OCRAMSIZE:0x000C0000)"/>      <!-- OCRAM 1+2 combined - Secure-->
+	<MemorySegment name="OCRAM1_NS"         start="$(OCRAM1START_NS:0x20480000)"        size="$(OCRAM1SIZE_NS:0x00080000)"/>  <!-- OCRAM1 -->
+	<MemorySegment name="OCRAM1"            start="$(OCRAM1START:0x30480000)"           size="$(OCRAM1SIZE:0x00080000)"/>     <!-- OCRAM1 - Secure-->
+	<MemorySegment name="OCRAM2_NS"         start="$(OCRAM2START_NS:0x20500000)"        size="$(OCRAM2SIZE_NS:0x00040000)"/>  <!-- OCRAM2 -->
+	<MemorySegment name="OCRAM2"            start="$(OCRAM2START:0x30500000)"           size="$(OCRAM2SIZE:0x00040000)"/>     <!-- OCRAM2 - Secure-->
 
-	<MemorySegment name="DTCM_NS"           start="$(DTCMSTART_NS:0x20000000)"          size="$(DTCMSIZE_NSA:0x00020000)"/>  <!-- Not Secure -->
-	<MemorySegment name="DTCM"              start="$(DTCMSTART:0x30000000)"             size="$(DTCMSIZE:0x00020000)"/>      <!-- Secure -->
-	<MemorySegment name="ITCM_NS"           start="$(ITCMSTART_NS:0x0FFE0000)"          size="$(ITCMSIZE_NS:0x00020000)"/>   <!-- Not Secure -->
-	<MemorySegment name="ITCM"              start="$(ITCMSTART:0x1FFE0000)"             size="$(ITCMSIZE:0x00020000)"/>      <!-- Secure -->
+	<MemorySegment name="DTCM_NS"           start="$(DTCMSTART_NS:0x20000000)"          size="$(DTCMSIZE_NSA:0x00020000)"/>   <!-- Not Secure -->
+	<MemorySegment name="DTCM"              start="$(DTCMSTART:0x30000000)"             size="$(DTCMSIZE:0x00020000)"/>       <!-- Secure -->
+	<MemorySegment name="ITCM_NS"           start="$(ITCMSTART_NS:0x0FFE0000)"          size="$(ITCMSIZE_NS:0x00020000)"/>    <!-- Not Secure -->
+	<MemorySegment name="ITCM"              start="$(ITCMSTART:0x1FFE0000)"             size="$(ITCMSIZE:0x00020000)"/>       <!-- Secure -->
 
-	<MemorySegment name="SDRAM_NS"          start="$(SDRAMSTART_NS:0x80000000)"         size="$(SDRAMSIZE:0x02000000)"/>     <!-- Not Secure -->
-	<MemorySegment name="SDRAM"             start="$(SDRAMSTART:0x90000000)"            size="$(SDRAMSIZE:0x02000000)"/>     <!-- Secure -->
-	<MemorySegment name="SDRAMAlias_NS"     start="$(SDRAMAliasSTART_NS:0x0C000000)"    size="$(SDRAMSIZE:0x02000000)"/>     <!-- Not Secure -->
-	<MemorySegment name="SDRAMAlias"        start="$(SDRAMAliasSTART:0x1C000000)"       size="$(SDRAMSIZE:0x02000000)"/>     <!-- Secure -->
+	<MemorySegment name="SDRAM_NS"          start="$(SDRAMSTART_NS:0x80000000)"         size="$(SDRAMSIZE:0x02000000)"/>      <!-- Not Secure -->
+	<MemorySegment name="SDRAM"             start="$(SDRAMSTART:0x90000000)"            size="$(SDRAMSIZE:0x02000000)"/>      <!-- Secure -->
+	<MemorySegment name="SDRAMAlias_NS"     start="$(SDRAMAliasSTART_NS:0x0C000000)"    size="$(SDRAMSIZE:0x02000000)"/>      <!-- Not Secure -->
+	<MemorySegment name="SDRAMAlias"        start="$(SDRAMAliasSTART:0x1C000000)"       size="$(SDRAMSIZE:0x02000000)"/>      <!-- Secure -->
 
 
 	<MemorySegment name="M7_DTCM_NS"        start="$(M7_DTCMSTART_NS:0x20400000)"       size="$(M7_DTCMSIZE_NSA:0x00040000)"/><!-- Not Secure -->
