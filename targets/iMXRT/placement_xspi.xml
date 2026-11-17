@@ -4,7 +4,7 @@
 		<ProgramSection                    load="Yes" name=".flash_conf"        keep="Yes" address_symbol="__FLASH_BASE" />
 
 		<ProgramSection alignment="0x1000" load="Yes" name=".vectors" address_symbol="__VECTOR_TABLE" start="__FLASH_BASE + $(VECTOR_OFFSET:0x4000)" />
-		<ProgramSection alignment="4"      load="Yes" name=".init" />
+		<ProgramSection alignment="4"      load="Yes" name=".init" inputsections="*(.init .init.* .text.startup .text.startup.*)"/>
 		<ProgramSection alignment="4"      load="Yes" name=".init_rodata" />
 		<ProgramSection alignment="4"      load="Yes" name=".fast"       runin=".fast_run" />
 		<ProgramSection alignment="4"      load="Yes" name=".text" />
