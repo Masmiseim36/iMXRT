@@ -1604,7 +1604,7 @@ AT_QUICKACCESS_SECTION_CODE(static void POWER_DMA_HWWake_LPRestore(void))
  *
  * @param exclude_from_pd the bits mask need to be cleared for the registers.
  */
-AT_QUICKACCESS_SECTION_CODE(void static POWER_EnterLowPower_FullConfig(const uint32_t exclude_from_pd[7],
+AT_QUICKACCESS_SECTION_CODE(void POWER_EnterLowPower_FullConfig(const uint32_t exclude_from_pd[7],
                                                                        power_mode_cfg_t mode,
                                                                        uint32_t pmic_mode_pins))
 {

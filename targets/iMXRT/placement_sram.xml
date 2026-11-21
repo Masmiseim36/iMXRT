@@ -1,0 +1,35 @@
+<!DOCTYPE Linker_Placement_File>
+<!-- The whole load image is located in one RAM segment, without any flash. Used for a core which can't execute in
+     place and whose image is copied to its RAM by another core (e.g. CPU1 of the i.MX RT700). -->
+<Root name="SRAM Section Placement">
+	<MemorySegment name="$(FLASH_NAME:SRAM)">
+		<ProgramSection alignment="0x100" load="Yes" name=".vectors" />
+		<ProgramSection alignment="4"     load="Yes" name=".init" />
+		<ProgramSection alignment="4"     load="Yes" name=".init_rodata" />
+		<ProgramSection alignment="4"     load="Yes" name=".fast" />
+		<ProgramSection alignment="4"     load="Yes" name=".text" />
+		<ProgramSection alignment="4"     load="Yes" name=".text_tcm" />
+		<ProgramSection alignment="4"     load="Yes" name=".dtors" />
+		<ProgramSection alignment="4"     load="Yes" name=".ctors" />
+		<ProgramSection alignment="4"     load="Yes" name=".rodata" />
+		<ProgramSection alignment="4"     load="Yes" name=".rodata_tcm" />
+		<ProgramSection alignment="4"     load="Yes" name=".ARM.exidx" address_symbol="__exidx_start" end_symbol="__exidx_end" />
+		<ProgramSection alignment="4"     load="Yes" name=".data"       runin=".data_run" />
+		<ProgramSection alignment="4"     load="Yes" name=".tdata"      runin=".tdata_run" />
+		<ProgramSection alignment="4"     load="Yes" name=".data_tcm"   runin=".data_tcm_run" />
+	</MemorySegment>
+
+	<MemorySegment name="$(RAM_NAME:SRAM)">
+		<ProgramSection alignment="0x100" load="No" name=".vectors_ram" />
+		<ProgramSection alignment="4" load="No" name=".data_run" />
+		<ProgramSection alignment="4" load="No" name=".tdata_run" />
+		<ProgramSection alignment="4" load="No" name=".data_tcm_run" />
+		<ProgramSection alignment="4" load="No" name=".bss" />
+		<ProgramSection alignment="4" load="No" name=".tbss" />
+		<ProgramSection alignment="4" load="No" name=".bss_tcm" />
+		<ProgramSection alignment="4" load="No" name=".non_init" />
+		<ProgramSection alignment="4" load="No" name=".heap"          size="__HEAPSIZE__" />
+		<ProgramSection alignment="8" load="No" name=".stack"         size="__STACKSIZE__" />
+		<ProgramSection alignment="8" load="No" name=".stack_process" size="__STACKSIZE_PROCESS__" />
+	</MemorySegment>
+</Root>

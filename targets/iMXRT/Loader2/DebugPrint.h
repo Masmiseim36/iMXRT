@@ -22,12 +22,10 @@ OF SUCH DAMAGE. */
 #ifndef _DEBUG_PRINT_H_
 #define _DEBUG_PRINT_H_
 
-#include "board.h"
-
 #define ENABLE_DEBUG_PRINT 0
 
-bool ConfigUart (void);
-void DebugPrint (const char *Message);
+bool ConfigUart  (void);
+void DebugPrint  (const char *Message);
 void DebugPrintf (const char *Message, ...);
 
 

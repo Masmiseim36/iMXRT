@@ -178,7 +178,7 @@
     linker_memory_map_file="../devices/$(Family)/MemoryMap_MIMXRT700.xml"
     linker_section_placement_file="$(StudioDir)/targets/Cortex_M/ram_placement.xml"
     linker_section_placement_macros="RAM_NAME=SRAM"
-    macros="DeviceName=MIMXRT798S_cm33_core0;Family=iMXRT700"
+    macros="DeviceName=MIMXRT798S_cm33_core0;Family=iMXRT700;Core=core0"
     property_groups_file_path="$(ProjectDir)/../propertyGroups.xml" />
   <configuration
     Name="CM33"
@@ -379,13 +379,13 @@
     build_output_file_name="Loader_iMXRT600_CM33.elf"
     inherited_configurations="CM33;600;Release" />
   <configuration
-    Name="MIMXRT700_Debug"
-    build_output_file_name="Loader_iMXRT700_CM33_Debug.elf"
-    inherited_configurations="CM33;700;Debug" />
+    Name="MIMXRT700_core0_Debug"
+    build_output_file_name="Loader_iMXRT700_core0_Debug.elf"
+    inherited_configurations="CM33;700;700_core0;Debug" />
   <configuration
-    Name="MIMXRT700_Release"
-    build_output_file_name="Loader_iMXRT700_CM33.elf"
-    inherited_configurations="CM33;700;Release" />
+    Name="MIMXRT700_core0_Release"
+    build_output_file_name="Loader_iMXRT700_core0.elf"
+    inherited_configurations="CM33;700;700_core0;Release" />
   <configuration
     Name="Release"
     c_preprocessor_definitions="NDEBUG=1"
@@ -406,7 +406,7 @@
       arm_target_loader_applicable_loaders=""
       arm_target_loader_default_loader=""
       arm_target_loader_reset_after_download="No"
-      batch_build_configurations="MIMXRT500_Release;MIMXRT600_Release;MIMXRT700_Release;MIMXRT1011_Release;MIMXRT1015_Release;MIMXRT1021_Release;MIMXRT1024_Release;MIMXRT1040_Release;MIMXRT1050_Release;MIMXRT1060_Release;MIMXRT1064_Release;MIMXRT1150_Release;MIMXRT1160_CM7_Release;MIMXRT1160_CM4_Release;MIMXRT1170_CM7_Release;MIMXRT1170_CM4_Release;MIMXRT1180_CM7_Release;MIMXRT1180_CM33_Release;MIMXRT2660_Release"
+      batch_build_configurations="MIMXRT500_Release;MIMXRT600_Release;MIMXRT700_core0_Release;MIMXRT1011_Release;MIMXRT1015_Release;MIMXRT1021_Release;MIMXRT1024_Release;MIMXRT1040_Release;MIMXRT1050_Release;MIMXRT1060_Release;MIMXRT1064_Release;MIMXRT1150_Release;MIMXRT1160_CM7_Release;MIMXRT1160_CM4_Release;MIMXRT1170_CM7_Release;MIMXRT1170_CM4_Release;MIMXRT1180_CM7_Release;MIMXRT1180_CM33_Release;MIMXRT2660_Release"
       c_system_include_directories="$(StudioDir)/include;$(PackagesDir)/include;$(ProjectDir)/../devices/$(Family);$(PackagesDir)/libraries/libmem_drivers"
       c_user_include_directories=".;./.."
       debug_register_definition_file="../devices/$(Family)/$(DeviceName)_registers.xml"
@@ -824,11 +824,16 @@
       <folder Name="iMXRT700">
         <configuration Name="700" build_exclude_from_build="No" />
         <configuration Name="Common" build_exclude_from_build="Yes" />
+        <file file_name="drivers/iMXRT700/board.c" />
         <file file_name="drivers/iMXRT700/board.h" />
-        <file file_name="drivers/iMXRT700/clock_config.c" />
         <file file_name="drivers/iMXRT700/clock_config.h" />
+        <file file_name="drivers/iMXRT700/clock_config_core0.c" />
+        <file file_name="drivers/cache/xcache/fsl_cache.c" />
+        <file file_name="drivers/cache/xcache/fsl_cache.h" />
         <file file_name="drivers/iMXRT700/fsl_clock.c" />
         <file file_name="drivers/iMXRT700/fsl_clock.h" />
+        <file file_name="drivers/fsl_glikey.c" />
+        <file file_name="drivers/fsl_glikey.h" />
         <file file_name="drivers/fsl_gpio.c" />
         <file file_name="drivers/fsl_gpio.h" />
         <file file_name="drivers/iMXRT700/fsl_iopctl.h" />
@@ -869,7 +874,9 @@
       <file file_name="$(StudioDir)/include/libmem_loader.h" />
     </folder>
     <folder Name="Source">
-      <file file_name="board.cpp" />
+      <file file_name="board.cpp">
+        <configuration Name="700" build_exclude_from_build="Yes" />
+      </file>
       <file file_name="board_generic.h" />
       <file file_name="DebugPrint.h" />
       <file file_name="DebugPrint_LPUART.cpp" />
@@ -915,6 +922,7 @@
       <file file_name="../devices/$(Family)/fsl_device_registers.h" />
       <file file_name="../iMXRT1180_Target.js" />
       <file file_name="../iMXRT600_Target.js" />
+      <file file_name="../iMXRT700_Target.js" />
       <file file_name="../iMXRT_Helper.js" />
       <file file_name="$(ProjectDir)/../iMXRT_Target.js">
         <configuration Name="Common" file_type="Target Script" />

@@ -39,8 +39,6 @@ OF SUCH DAMAGE. */
 #define IOPCTL_PIO_PUPD_DI 0x00u          /*!< \brief Disable pull-up / pull-down function */
 #define IOPCTL_PIO_SLEW_RATE_NORMAL 0x00u /*!< \brief Normal mode */
 
-void BOARD_InitFlexSPI0BPins (void); /* Function assigned for the Cortex-M33 */
-
 
 static constexpr uint32_t UartTx_PinConfig
 {

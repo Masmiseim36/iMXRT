@@ -631,6 +631,7 @@
         <file file_name="targets/iMXRT/Loader2/Loader_iMXRT1180_CM33.elf" />
         <file file_name="targets/iMXRT/Loader2/Loader_iMXRT1180_CM7.elf" />
         <file file_name="targets/iMXRT/Loader2/Loader_iMXRT600_CM33.elf" />
+        <file file_name="targets/iMXRT/Loader2/Loader_iMXRT700_core0.elf" />
       </folder>
       <file file_name="targets/iMXRT/iMXRT1180_Target.js" />
       <file file_name="targets/iMXRT/iMXRT600_Target.js" />
@@ -638,7 +639,9 @@
       <file file_name="targets/iMXRT/iMXRT_Target.js" />
       <file file_name="targets/iMXRT/placement_flexspi.xml" />
       <file file_name="targets/iMXRT/placement_ocram.xml" />
+      <file file_name="targets/iMXRT/placement_sram.xml" />
       <file file_name="targets/iMXRT/placement_tcm.xml" />
+      <file file_name="targets/iMXRT/placement_xspi.xml" />
       <file file_name="targets/iMXRT/project_templates.xml" />
       <file file_name="targets/iMXRT/propertyGroups.xml" />
     </folder>

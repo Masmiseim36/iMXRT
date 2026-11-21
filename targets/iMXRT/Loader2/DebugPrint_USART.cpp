@@ -23,6 +23,7 @@ OF SUCH DAMAGE. */
 #include <cstdint>
 #include <cstdarg>
 #include <cstdio>
+#include "board.h"
 #include "DebugPrint.h"
 #include "pin_mux.h"
 #include "fsl_clock.h"
