@@ -224,7 +224,12 @@ int main ([[maybe_unused]]uint32_t flags, [[maybe_unused]]uint32_t param)
 			InitializeAndTest (static_cast<FlexSPI_Helper *>(FLEXSPI2), MemoryType::QuadSPI);
 		#endif
 		#ifdef XSPI0
-			InitializeAndTest (static_cast<FlexSPI_Helper *>(XSPI0),MemoryType::OctaSPI_DDR); // MemType_Hyperflash - MemType_OctaSPI_DDR - MemType_QuadSPI
+			#if (defined(MIMXRT2661_SERIES) || defined(MIMXRT2662_SERIES) || defined(MIMXRT2663_SERIES))
+				// The iMXRT2660-EVK has a Quad-SPI flash (Winbond W25H512NW) connected to XSPI0
+				InitializeAndTest (static_cast<FlexSPI_Helper *>(XSPI0), MemoryType::QuadSPI);
+			#else
+				InitializeAndTest (static_cast<FlexSPI_Helper *>(XSPI0), MemoryType::OctaSPI_DDR); // MemType_Hyperflash - MemType_OctaSPI_DDR - MemType_QuadSPI
+			#endif
 		#endif
 		#ifdef XSPI1
 			InitializeAndTest (static_cast<FlexSPI_Helper *>(XSPI1), MemoryType::QuadSPI); // MemType_Hyperflash - MemType_OctaSPI_DDR - MemType_QuadSPI

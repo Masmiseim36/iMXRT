@@ -166,6 +166,8 @@ namespace Winbond
 		// Check the Address Mode (3-byte or 4-byte)
 		StatusRegister3 statReg3;
 		stat = statReg3.Read (flexSPI);
+		if (stat != kStatus_Success)
+			return LibmemStaus_Error;
 		if (info.Capacity > Capacity_128MBit && statReg3.CurrentAddressMode == 0)
 		{
 			// Enable 4byte mode
@@ -180,7 +182,17 @@ namespace Winbond
 			if (stat != kStatus_Success)
 				return LibmemStaus_Error;
 		}
+
+		// Verify that the wanted address mode is active (SR3.ADS)
 		stat = statReg3.Read (flexSPI);
+		if (stat != kStatus_Success)
+			return LibmemStaus_Error;
+		const uint32_t wantedAddressMode = (info.Capacity > Capacity_128MBit) ? 1U : 0U;
+		if (statReg3.CurrentAddressMode != wantedAddressMode)
+		{
+			DebugPrint ("Winbond: address mode not latched\r\n");
+			return LibmemStaus_Error;
+		}
 
 		return LibmemStaus_Success;
 	}

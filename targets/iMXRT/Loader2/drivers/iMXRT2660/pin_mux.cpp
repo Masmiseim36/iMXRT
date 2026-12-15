@@ -118,8 +118,8 @@ namespace
 				IOMUXC_PIO5_9_MAIN_XSPI1_DATA7
 			},
 			// clock                       chip select                    data0
-			IOMUXC_PIO5_5_HSP_GPIO3_GPIO5, IOMUXC_PIO5_0_HSP_GPIO3_GPIO0, IOMUXC_PIO5_10_HSP_GPIO3_GPIO10,
-			HSP__GPIO_3, 5, 0, 10
+			IOMUXC_PIO5_5_HSP_GPIO3_GPIO5, IOMUXC_PIO5_0_HSP_GPIO3_GPIO0, IOMUXC_PIO5_1_HSP_GPIO3_GPIO1,
+			HSP__GPIO_3, 5, 0, 1
 		},
 		FlexSPiPinConfig
 		{
@@ -157,6 +157,9 @@ namespace
 		SetPinMux (config.data[1],    PinConfig_Data);
 		SetPinMux (config.data[2],    PinConfig_Data);
 		SetPinMux (config.data[3],    PinConfig_Data);
+		// The sampling uses the DQS pad loopback (even if the Quad-SPI flash has no DQS pin), so DQS has to be muxed
+		// to the XSPI function. Otherwise the read data are not sampled correctly.
+		SetPinMux (config.dqs,        PinConfig_Dqs);
 	}
 
 
@@ -164,7 +167,6 @@ namespace
 	{
 		InitQuadSpi (config);
 
-		SetPinMux (config.dqs,     PinConfig_Dqs);
 		SetPinMux (config.data[4], PinConfig_Data);
 		SetPinMux (config.data[5], PinConfig_Data);
 		SetPinMux (config.data[6], PinConfig_Data);

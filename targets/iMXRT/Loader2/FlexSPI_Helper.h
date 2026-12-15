@@ -63,6 +63,25 @@ static const char *MemoryTypeName[]
 	"Hyperram"
 };
 
+/*! \brief Check if the memory type is operated with DDR (double data rate). Octa-SPI DDR and the Hyper-Bus
+memories need the DDR configuration and the data strobe (DQS), a Quad-SPI memory in SDR mode neither needs one nor offers one.
+\param memType The Type of SPI-interface to use
+\return true if the memory type is operated with DDR */
+inline constexpr bool IsDdrMemory (MemoryType memType)
+{
+	return memType == MemoryType::OctaSPI_DDR || memType == MemoryType::QuadSPI_DDR ||
+	       memType == MemoryType::Hyperflash  || memType == MemoryType::Hyperram;
+}
+
+/*! \brief Check if the memory type uses an octal bus (eight data lines)
+\param memType The Type of SPI-interface to use
+\return true if the memory type uses eight data lines */
+inline constexpr bool IsOctalMemory (MemoryType memType)
+{
+	return memType == MemoryType::OctaSPI_DDR || memType == MemoryType::OctaSPI ||
+	       memType == MemoryType::Hyperflash  || memType == MemoryType::Hyperram;
+}
+
 enum LUT_CommandOffsets
 {
 	LUT_ReadArray       = 0,

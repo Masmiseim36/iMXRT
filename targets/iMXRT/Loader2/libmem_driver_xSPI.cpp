@@ -63,7 +63,7 @@ OF SUCH DAMAGE. */
 			*/
 			xspi_device_config_t DeviceConfig
 			{
-				.xspiRootClk           = 400000000,  /*!< 400MHz */
+				.xspiRootClk           = 0,  /*!< Set target specific in Libmem_InitializeDriver_xSPI, after the clock is configured */
 				.enableCknPad          = false,  /*!< Do not support differential clock */      
 				.deviceInterface       = kXSPI_StrandardExtendedSPI,  /*!< Support Single IO and Octal IO */
 				.interfaceSettings
@@ -198,8 +198,69 @@ OF SUCH DAMAGE. */
 				return LibmemStaus_InvalidDevice;
 		}
 		POWER_ApplyPD   ();
+		Xspi::DeviceConfig.xspiRootClk = 400000000;   // All instances run with 400MHz (see above) ToDo: Check if a call of CLOCK_GetXspiClkFreq would also work
 	#elif (defined(MIMXRT2661_SERIES) || defined(MIMXRT2662_SERIES) || defined(MIMXRT2663_SERIES))
-		#warning "Fill me"
+		// The xspiN_fclk-root is fed by the Sys-PLL DIV4 (500 MHz)
+		//    xspiN_fclk         = SysPllDiv4 / FclkDivider          --> "2x" serial memory clock (ipg_clk_2xsfif)
+		//    xspiN_fclk_divided = xspiN_fclk / SckDivider           --> SCK (ipg_clk_sfck, ipg_clk_sfif)
+		// The 2x clock has to be exactly twice the SCK. With SckDivider = 1 the read datapath and the DQS-pad-loopback sampling corrupt the data.
+		static constexpr uint8_t FclkDivider {2};
+		static constexpr uint8_t SckDivider  {2};
+		// Clock gate, clock root and dividers are per instance. The Sys-PLL (DIV4 root) is already running (BOARD_BootClockRUN).
+		clock_ip_name_t gate {};
+		clock_root_t    root {};
+		uint8_t         mux  {};
+		switch (base->GetBaseAddr ())
+		{
+			#ifdef XSPI0
+				case XSPI0_BASE:
+				case XSPI0_BASE_NS:
+					gate = kCLOCK_MAIN_xspi0;
+					root = kCLOCK_Root_MAIN_xspi0_fclk_divided;
+					mux  = static_cast<uint8_t>(kCLOCK_XSPI0_ClockRoot_SYSPLLDIV4);
+					break;
+			#endif
+			#ifdef XSPI1
+				case XSPI1_BASE:
+				case XSPI1_BASE_NS:
+					gate = kCLOCK_MAIN_xspi1;
+					root = kCLOCK_Root_MAIN_xspi1_fclk_divided;
+					mux  = static_cast<uint8_t>(kCLOCK_XSPI1_ClockRoot_SYSPLLDIV4);
+					break;
+			#endif
+			default:
+				return LibmemStaus_InvalidDevice;
+		}
+
+		// The gate has to be open before the registers of the controller can be accessed
+		CLOCK_EnableClock (gate);
+
+		// Quiesce the controller: block new AHB prefetches, abort running ones and wait until it is idle.
+		// The module must be disabled while its clock is switched. The prefetch gets re-enabled by XSPI_Init.
+		base->SPTRCLR |= XSPI_SPTRCLR_PREFETCH_DIS_MASK;
+		base->SPTRCLR |= XSPI_SPTRCLR_ABRT_CLR_MASK;
+		for (uint32_t timeout = 0; (base->SR & (XSPI_SR_BUSY_MASK | XSPI_SR_AHB_ACC_MASK | XSPI_SR_IP_ACC_MASK)) != 0 && timeout < 1000000UL; timeout++)
+			;
+		base->MCR |= XSPI_MCR_MDIS_MASK;
+
+		// Select the source and set both dividers (CLOCK_SetRootClock expects the actual divider values)
+		const clock_root_config_t rootConfig
+		{
+			.clockShutdown = false,
+			.mux           = mux,
+			.div           = FclkDivider,
+			.sndDiv        = SckDivider,
+		};
+		CLOCK_SetRootClock (root, &rootConfig);
+
+		// CLOCK_GetRootClockFreq returns the frequency of the xspiN_fclk_divided (=SCK). The driver needs the 2x clock (xspiN_fclk)
+		const uint32_t sckFrequency = CLOCK_GetRootClockFreq (root);
+		if (sckFrequency == 0)
+		{
+			DebugPrint ("xSPI clock not running\r\n");
+			return LibmemStaus_InvalidDevice;
+		}
+		Xspi::DeviceConfig.xspiRootClk = sckFrequency * SckDivider;   // 250MHz (SCK = 125MHz)
 	#endif
 
 		xspi_ahb_access_config_t xspiAhbAccessConfig
@@ -293,7 +354,35 @@ OF SUCH DAMAGE. */
 			// Disable the caches. Otherwise written data may not be visible
 			XSPI_Cache64_DisableCache (CACHE64_CTRL0_NS);
 			XSPI_Cache64_DisableCache (CACHE64_CTRL1_NS);
+		#elif defined(CMPT__LLC)
+			// Disable the caches. Otherwise written data may not be visible
+			// The L1 caches (only if enabled) first, then the last-level cache (LLC), which caches the XSPI aperture.
+			// The loader runs from ITCM, so switching off the LLC does not affect the code fetch.
+			if ((SCB->CCR & SCB_CCR_DC_Msk) != 0U)
+				SCB_DisableDCache ();	// cleans, invalidates and disables the L1 data cache
+			if ((SCB->CCR & SCB_CCR_IC_Msk) != 0U)
+				SCB_DisableICache ();
+			CMPT__LLC->CCUCTCR &= ~(LLC_CCUCTCR_LOOKUPEN_MASK | LLC_CCUCTCR_FILLEN_MASK);
+			__DSB ();
+			__ISB ();
 		#endif
+
+		// The Quad-SPI/Octa-SPI decision is made by the memory type passed by the host (like in the FlexSPI driver).
+		// Only a DDR memory gets the DDR configuration. A Quad-SPI memory runs in SDR mode and has no data strobe.
+		const bool ddrMemory = IsDdrMemory (memType);
+		#if (defined(FSL_FEATURE_XSPI_HAS_DDR) && FSL_FEATURE_XSPI_HAS_DDR)
+			Xspi::DeviceConfig.ptrDeviceDdrConfig = ddrMemory ? &Xspi::FlashDDrConfig : nullptr;
+		#endif
+		Xspi::DeviceConfig.sampleClkConfig.dllConfig.enableCdl8 = ddrMemory;
+
+		// ToDo: Open points for the Quad-SPI flash of the iMXRT2660 (W25H512NW), to be verified on the hardware:
+		//   - Pin drive strength: The SDK example uses 33 Ohm (0x3000/0x3080/0x3090), pin_mux.cpp uses 50 Ohm and the high-speed mode.
+		//   - Flash left in QPI mode (4-4-4): The SDK example sends "Reset Enable" (0x66) and "Reset Memory" (0x99) on 4 pads
+		//     before the first SPI command. The JEDEC-reset by GPIO in Init_Libmem may not be sufficient.
+		//   - Winbond LUT (FlexSPI_Winbond.h) not touched yet, as it works on the other boards. The SDK differs in:
+		//       * Read Status Register 3: 8 clocks dummy between command and data (otherwise the XSPI may stall). Unknown if the
+		//         behavior is generic or specific for the iMXRT2660. ERR052528 (minimum read size of 8 bytes) is generic for the XSPI.
+		//       * Fast Read Quad I/O: SDK uses 0xEC (1-4-4, 4-byte address) with a mode phase (2 clocks) + 4 dummy clocks, we use 0xEB with 6 dummy clocks.
 
 		XSPI_Init            (base, &config);
 		XSPI_SetDeviceConfig (base, &Xspi::DeviceConfig);
@@ -375,7 +464,10 @@ OF SUCH DAMAGE. */
 			geometry[0].count = flashSize / (geometry[0].size / 1024);
 			flashSize *= 1024;	// Convert kBytes to bytes
 
-			Xspi::DeviceConfig.sampleClkConfig.sampleClkSource = kXSPI_SampleClkFromExternalDQS; // To achieve high speeds - always use DQS
+			// To achieve high speeds with DDR memories - always use DQS. A Quad-SPI memory in SDR mode has no DQS
+			// and keeps the sampling from the DQS pad loopback
+			if (ddrMemory)
+				Xspi::DeviceConfig.sampleClkConfig.sampleClkSource = kXSPI_SampleClkFromExternalDQS;
 			XSPI_SetDeviceConfig (base, &Xspi::DeviceConfig); // changing the clock requires reinitialization
 		}
 

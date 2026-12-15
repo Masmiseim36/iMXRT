@@ -340,8 +340,7 @@ LibmemStatus_t Libmem_InitializeDriver_xSPI (FlexSPI_Helper *base, MemoryType me
 		if (GetPortWidth (base) != 8)
 		{
 			// Only true when using Octa-Mode
-			config.enableCombination = (memType == MemoryType::OctaSPI_DDR || memType == MemoryType::OctaSPI || 
-										memType == MemoryType::Hyperflash  || memType == MemoryType::Hyperram);
+			config.enableCombination = IsOctalMemory (memType);
 		}
 	#endif
 	config.ahbConfig.enableAHBPrefetch    = true;	// Enable AHB prefetching
@@ -468,7 +467,7 @@ LibmemStatus_t Libmem_InitializeDriver_xSPI (FlexSPI_Helper *base, MemoryType me
 	}
 
 	// Reconfigure the interface according to the gathered flash information and configuration
-	if (memType == MemoryType::OctaSPI_DDR || memType == MemoryType::QuadSPI_DDR || memType == MemoryType::Hyperflash || memType == MemoryType::Hyperram)
+	if (IsDdrMemory (memType))
 	{
 		config.rxSampleClock = kFLEXSPI_ReadSampleClkExternalInputFromDqsPad;// To achieve high speeds - always use DQS
 		#if (defined(MIMXRT533S_SERIES)   || defined(MIMXRT555S_SERIES) || defined(MIMXRT595S_cm33_SERIES))
