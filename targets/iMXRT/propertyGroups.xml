@@ -1055,7 +1055,7 @@
 		</groupEntry>
 
 
-		<groupEntry name="MIMXRT1181CVM8B" aka="MIMXRT1181xxxx" family="iMXRT1180">
+		<groupEntry name="MIMXRT1181CVP2B" aka="MIMXRT1181xxxx" family="iMXRT1180">
 			<property name="macros" value="DeviceName=MIMXRT1181;Family=iMXRT1180;Core=CM33;Loader=iMXRT1180" />
 			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x.xml" />
 			<property name="arm_architecture" value="v8M_Mainline" />
@@ -1066,7 +1066,7 @@
 			<cdefine name="CPU_MIMXRT1181CVP2B" />
 		</groupEntry>
 
-		<groupEntry name="MIMXRT1182CVM8B" aka="MIMXRT1182xxxx" family="iMXRT1180">
+		<groupEntry name="MIMXRT1182CVP2B" aka="MIMXRT1182xxxx" family="iMXRT1180">
 			<property name="macros" value="DeviceName=MIMXRT1182;Family=iMXRT1180;Core=CM33;Loader=iMXRT1180" />
 			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x.xml" />
 			<property name="arm_architecture" value="v8M_Mainline" />
@@ -1077,24 +1077,45 @@
 			<cdefine name="CPU_MIMXRT1182CVP2B" />
 		</groupEntry>
 
-		<groupEntry name="MIMXRT118CXVJ8C_cm7" aka="MIMXRT118Cxxxx_M7" family="iMXRT1180">
-			<property name="macros" value="DeviceName=MIMXRT118C_cm7;Family=iMXRT1180;Core=CM7;Loader=iMXRT1180" />
-			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x_cm7.xml" />
+		<groupEntry name="MIMXRT1183CHM8C_cm7" aka="MIMXRT1183xxxx" family="iMXRT1180">
+			<property name="macros" value="DeviceName=MIMXRT1183;Family=iMXRT1180;Core=CM7;Loader=iMXRT1180" />
+			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x.xml" />
 			<property name="arm_architecture" value="v7EM" />
 			<property name="arm_core_type" value="Cortex-M7" />
 			<property name="arm_fpu_type" value="FPv5-D16" />
-			<cdefine name="CPU_MIMXRT118CXVJ8C_cm7" />
+			<property name="arm_v8M_has_cmse" value="Yes" />
+			<cdefine name="CPU_MIMXRT1183CHM8C_cm7" />
 		</groupEntry>
-		<groupEntry name="MIMXRT118CXVJ8C_cm33" aka="MIMXRT118Cxxxx_M33" family="iMXRT1180">
-			<property name="macros" value="DeviceName=MIMXRT118C_cm33;Family=iMXRT1180;Core=CM33;Loader=iMXRT1180" />
+		<groupEntry name="MIMXRT1183CHM8C_cm33" aka="MIMXRT1183xxxx_M33" family="iMXRT1180">
+			<property name="macros" value="DeviceName=MIMXRT1183_cm33;Family=iMXRT1180;Core=CM33;Loader=iMXRT1180" />
 			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x_cm33.xml" />
 			<property name="arm_architecture" value="v8M_Mainline" />
 			<property name="arm_core_type" value="Cortex-M33" />
 			<property name="arm_fpu_type" value="FPv5-SP-D16" />
 			<property name="arm_v8M_has_cmse" value="Yes" />
 			<property name="arm_v8M_has_dsp" value="Yes" />
-			<cdefine name="CPU_MIMXRT118CXVJ8C_cm33" />
-		</groupEntry>a
+			<cdefine name="CPU_MIMXRT1183CHM8C_cm33" />
+		</groupEntry>
+
+		<groupEntry name="MIMXRT1184CHM8C_cm7" aka="MIMXRT1184xxxx" family="iMXRT1180">
+			<property name="macros" value="DeviceName=MIMXRT1184;Family=iMXRT1180;Core=CM7;Loader=iMXRT1180" />
+			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x.xml" />
+			<property name="arm_architecture" value="v7EM" />
+			<property name="arm_core_type" value="Cortex-M7" />
+			<property name="arm_fpu_type" value="FPv5-D16" />
+			<property name="arm_v8M_has_cmse" value="Yes" />
+			<cdefine name="CPU_MIMXRT1184CHM8C_cm7" />
+		</groupEntry>
+		<groupEntry name="MIMXRT1184CHM8C_cm33" aka="MIMXRT1184xxxx_M33" family="iMXRT1180">
+			<property name="macros" value="DeviceName=MIMXRT1184_cm33;Family=iMXRT1180;Core=CM33;Loader=iMXRT1180" />
+			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x_cm33.xml" />
+			<property name="arm_architecture" value="v8M_Mainline" />
+			<property name="arm_core_type" value="Cortex-M33" />
+			<property name="arm_fpu_type" value="FPv5-SP-D16" />
+			<property name="arm_v8M_has_cmse" value="Yes" />
+			<property name="arm_v8M_has_dsp" value="Yes" />
+			<cdefine name="CPU_MIMXRT1184CHM8C_cm33" />
+		</groupEntry>
 
 		<groupEntry name="MIMXRT1185XVJ8C_cm7" aka="MIMXRT1185xxxx_M7" family="iMXRT1180">
 			<property name="macros" value="DeviceName=MIMXRT1185_cm7;Family=iMXRT1180;Core=CM7;Loader=iMXRT1180" />
@@ -1171,6 +1192,65 @@
 			<property name="arm_v8M_has_dsp" value="Yes" />
 			<cdefine name="CPU_MIMXRT1189CVM8B_cm33" />
 		</groupEntry>
+
+		<groupEntry name="MIMXRT118CXVJ8C_cm7" aka="MIMXRT118Cxxxx_M7" family="iMXRT1180">
+			<property name="macros" value="DeviceName=MIMXRT118C_cm7;Family=iMXRT1180;Core=CM7;Loader=iMXRT1180" />
+			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x_cm7.xml" />
+			<property name="arm_architecture" value="v7EM" />
+			<property name="arm_core_type" value="Cortex-M7" />
+			<property name="arm_fpu_type" value="FPv5-D16" />
+			<cdefine name="CPU_MIMXRT118CXVJ8C_cm7" />
+		</groupEntry>
+		<groupEntry name="MIMXRT118CXVJ8C_cm33" aka="MIMXRT118Cxxxx_M33" family="iMXRT1180">
+			<property name="macros" value="DeviceName=MIMXRT118C_cm33;Family=iMXRT1180;Core=CM33;Loader=iMXRT1180" />
+			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x_cm33.xml" />
+			<property name="arm_architecture" value="v8M_Mainline" />
+			<property name="arm_core_type" value="Cortex-M33" />
+			<property name="arm_fpu_type" value="FPv5-SP-D16" />
+			<property name="arm_v8M_has_cmse" value="Yes" />
+			<property name="arm_v8M_has_dsp" value="Yes" />
+			<cdefine name="CPU_MIMXRT118CXVJ8C_cm33" />
+		</groupEntry>
+
+		<groupEntry name="MIMXRT118DCHM8C_cm7" aka="MIMXRT118Dxxxx_M7" family="iMXRT1180">
+			<property name="macros" value="DeviceName=MIMXRT118D_cm7;Family=iMXRT1180;Core=CM7;Loader=iMXRT1180" />
+			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x_cm7.xml" />
+			<property name="arm_architecture" value="v7EM" />
+			<property name="arm_core_type" value="Cortex-M7" />
+			<property name="arm_fpu_type" value="FPv5-D16" />
+			<cdefine name="CPU_MIMXRT118DCHM8C_cm7" />
+		</groupEntry>
+		<groupEntry name="MIMXRT118DCHM8C_cm33" aka="MIMXRT118Dxxxx_M33" family="iMXRT1180">
+			<property name="macros" value="DeviceName=MIMXRT118D_cm33;Family=iMXRT1180;Core=CM33;Loader=iMXRT1180" />
+			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x_cm33.xml" />
+			<property name="arm_architecture" value="v8M_Mainline" />
+			<property name="arm_core_type" value="Cortex-M33" />
+			<property name="arm_fpu_type" value="FPv5-SP-D16" />
+			<property name="arm_v8M_has_cmse" value="Yes" />
+			<property name="arm_v8M_has_dsp" value="Yes" />
+			<cdefine name="CPU_MIMXRT118DCHM8C_cm33" />
+		</groupEntry>
+
+		<groupEntry name="MIMXRT118ECHM8C_cm7" aka="MIMXRT118Exxxx_M7" family="iMXRT1180">
+			<property name="macros" value="DeviceName=MIMXRT118E_cm7;Family=iMXRT1180;Core=CM7;Loader=iMXRT1180" />
+			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x_cm7.xml" />
+			<property name="arm_architecture" value="v7EM" />
+			<property name="arm_core_type" value="Cortex-M7" />
+			<property name="arm_fpu_type" value="FPv5-D16" />
+			<cdefine name="CPU_MIMXRT118ECHM8C_cm7" />
+		</groupEntry>
+		<groupEntry name="MIMXRT118ECHM8C_cm33" aka="MIMXRT118Exxxx_M33" family="iMXRT1180">
+			<property name="macros" value="DeviceName=MIMXRT118E_cm33;Family=iMXRT1180;Core=CM33;Loader=iMXRT1180" />
+			<property name="linker_memory_map_file" value="$(TargetsDir)/iMXRT/devices/$(Family)/MemoryMap_MIMXRT118x_cm33.xml" />
+			<property name="arm_architecture" value="v8M_Mainline" />
+			<property name="arm_core_type" value="Cortex-M33" />
+			<property name="arm_fpu_type" value="FPv5-SP-D16" />
+			<property name="arm_v8M_has_cmse" value="Yes" />
+			<property name="arm_v8M_has_dsp" value="Yes" />
+			<cdefine name="CPU_MIMXRT118ECHM8C_cm33" />
+		</groupEntry>
+
+
 
 		<groupEntry name="MIMXRT2661CHPAA" aka="MIMXRT2661xxxAA" family="iMXRT2660">
 			<property name="macros" value="DeviceName=MIMXRT2661;Family=iMXRT2660;Core=CM85;Loader=iMXRT2660" />
