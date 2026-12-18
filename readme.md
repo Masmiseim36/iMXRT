@@ -9,39 +9,32 @@ This package enhances the original package by
 - Enabling debugging in the external-SDRAM-memory
 - Added a loader (in Source code) which supports different Flash memory targets
 - Supporting both the FlexSPI and the newer xSPI memory interface
-- Adding support for iMXRT600 / iMXRT700 / iMXRT1150 / iMXRT1180 (with restrictions)
+- Adding support for iMXRT600 / iMXRT700 / iMXRT1150 / iMXRT2660
 
 Sample code for booting from external Flash can be found in this repository: https://github.com/Masmiseim36/Coremark_iMXRT
 
-The following Controllers are supported:
+The following Controllers are supported:  
+- [iMXRT600](https://www.nxp.com/products/i.MX-RT600)
+- [iMXRT700](https://www.nxp.com/products/i.MX-RT700)
+- [iMXRT1010](https://www.nxp.com/products/i.MX-RT1010)
+- [iMXRT1015](https://www.nxp.com/products/i.MX-RT1015)
+- [iMXRT1020](https://www.nxp.com/products/i.MX-RT1020)
+- [iMXRT1024](https://www.nxp.com/products/i.MX-RT1024)
+- [iMXRT1040](https://www.nxp.com/products/i.MX-RT1040)
+- [iMXRT1050](https://www.nxp.com/products/i.MX-RT1050)
+- [iMXRT1060](https://www.nxp.com/products/i.MX-RT1060)
+- [iMXRT1064](https://www.nxp.com/products/i.MX-RT1064)
+- [iMXRT1150](https://www.nxp.com/products/i.MX-RT1150)
+- [iMXRT1160](https://www.nxp.com/products/i.MX-RT1160)
+- [iMXRT1170](https://www.nxp.com/products/i.MX-RT1170)
+- [iMXRT1180](https://www.nxp.com/products/i.MX-RT1180)  
 
-- [iMXRT600](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt600-crossover-mcu-with-arm-cortex-m33-and-dsp-cores:i.MX-RT600)
-- iMXRT700  
-  Limited functionality:
-  - the support is not yet complete
-- [iMXRT1010](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1010-crossover-mcu-with-arm-cortex-m7-core:i.MX-RT1010)
-- [iMXRT1015](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1015-crossover-mcu-with-arm-cortex-m7-core:i.MX-RT1015)
-- [iMXRT1020](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1020-crossover-mcu-with-arm-cortex-m7-core:i.MX-RT1020)
-- [iMXRT1024](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1024-crossover-mcu-with-arm-cortex-m7-core:i.MX-RT1024)
-- [iMXRT1040](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1040-crossover-mcu-with-arm-cortex-m7-core:i.MX-RT1040)
-- [iMXRT1050](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1050-crossover-mcu-with-arm-cortex-m7-core:i.MX-RT1050)
-- [iMXRT1060](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1060-crossover-mcu-with-arm-cortex-m7-core:i.MX-RT1060)
-- [iMXRT1064](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1064-crossover-mcu-with-arm-cortex-m7-core:i.MX-RT1064)
-- iMXRT1150
-- [iMXRT1160](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1160-crossover-high-performance-mcu-with-arm-cortex-m7-and-cortex-m4-cores:i.MX-RT1160)
-- [iMXRT1170](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1170-crossover-mcu-family-first-ghz-mcu-with-arm-cortex-m7-and-cortex-m4-cores:i.MX-RT1170)
-- [iMXRT1180](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/i-mx-rt-crossover-mcus/i-mx-rt1180-crossover-mcu-with-tsn-switch-and-edgelock:i.MX-RT1180)  
-  Limited functionality:
-  - Native dual-core debugging is not yet possible
-  - the controller must be reset manually after each debugging process
-  - Only the internal RAM memory is supported
-
-Support for the iMXRT500 is prepared - CMSIS files, memory map, register descriptions and a loader configuration are present - but the family is not offered for selection yet, because the loader binary is still missing.
+Support for the [iMXRT500](https://www.nxp.com/products/i.MX-RT500) is prepared - CMSIS files, memory map, register descriptions and a loader configuration are present - but the family is not offered for selection yet, because the loader binary is still missing.
 
 ## Build and Install
 
 The Package is provided unpacked and has to be packed before it can be installed. For this open the Project File located in the root of the project with the Crossworks IDE (File imxrt.hzp). Then “compile" it like a normal project (Build -> Build iMXRT). This will create the CPU-Support package in the root-Folder of the project (-> iMXRT.hzq).
-To install the new created package, go to Tools -> Packages -> Manually Install Packages and choose the new File.
+To install the new created package, go to Tools -> Packages -> Manually Install Packages and choose the new File.  
 ![Package Manager](./doc/Menu_PackageManagerManual.png)  
 :grey_exclamation: Uninstall a possibly already existing iMXRT-CPU-Support package before installing the new one. The Folder Structure and the predefined macros are different, those packages are not compatible to each other. :grey_exclamation:
 
