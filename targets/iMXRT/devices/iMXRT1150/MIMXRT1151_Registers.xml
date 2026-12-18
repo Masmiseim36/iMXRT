@@ -1,5 +1,5 @@
 <!DOCTYPE Register_Definition_File>
-<Processor description="MIMXRT1151DHM8B,MIMXRT1151DVM8B,MIMXRT1151XHM8B,MIMXRT1151XVM8B" name="MIMXRT1151">
+<Processor description="MIMXRT1151CHM8B,MIMXRT1151CVM8B,MIMXRT1151DHM8B,MIMXRT1151DVM8B,MIMXRT1151XHM8B,MIMXRT1151XVM8B" name="MIMXRT1151">
   <RegisterGroup description="Fractional PLL" name="AUDIO_PLL" start="0">
     <Register access="Read/Write" description="Fractional PLL Control Register" name="CTRL0" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x0">
       <BitField description="DIV_SELECT" name="DIV_SELECT" size="7" start="0" />
@@ -50569,7 +50569,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA00 of instance: SEMC" name="ALT0_semc_DATA0" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM4_PWM0_A of instance: FLEXPWM4" name="ALT1_flexpwm4_PWMA0" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO00 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO0" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO00 of instance: GPIO1" name="ALT5_GPIO1_IO0" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D00 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO0" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO00 of instance: GPIO7" name="ALT10_gpio7_IO0" start="0xA" />
       </BitField>
@@ -50582,7 +50582,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA01 of instance: SEMC" name="ALT0_semc_DATA1" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM4_PWM0_B of instance: FLEXPWM4" name="ALT1_flexpwm4_PWMB0" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO01 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO1" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO01 of instance: GPIO1" name="ALT5_GPIO1_IO1" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D01 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO1" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO01 of instance: GPIO7" name="ALT10_gpio7_IO1" start="0xA" />
       </BitField>
@@ -50595,7 +50595,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA02 of instance: SEMC" name="ALT0_semc_DATA2" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM4_PWM1_A of instance: FLEXPWM4" name="ALT1_flexpwm4_PWMA1" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO02 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO2" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO02 of instance: GPIO1" name="ALT5_GPIO1_IO2" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D02 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO2" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO02 of instance: GPIO7" name="ALT10_gpio7_IO2" start="0xA" />
       </BitField>
@@ -50608,7 +50608,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA03 of instance: SEMC" name="ALT0_semc_DATA3" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM4_PWM1_B of instance: FLEXPWM4" name="ALT1_flexpwm4_PWMB1" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO03 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO3" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO03 of instance: GPIO1" name="ALT5_GPIO1_IO3" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D03 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO3" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO03 of instance: GPIO7" name="ALT10_gpio7_IO3" start="0xA" />
       </BitField>
@@ -50621,7 +50621,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA04 of instance: SEMC" name="ALT0_semc_DATA4" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM4_PWM2_A of instance: FLEXPWM4" name="ALT1_flexpwm4_PWMA2" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO04 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO4" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO04 of instance: GPIO1" name="ALT5_GPIO1_IO4" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D04 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO4" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO04 of instance: GPIO7" name="ALT10_gpio7_IO4" start="0xA" />
       </BitField>
@@ -50634,7 +50634,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA05 of instance: SEMC" name="ALT0_semc_DATA5" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM4_PWM2_B of instance: FLEXPWM4" name="ALT1_flexpwm4_PWMB2" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO05 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO5" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO05 of instance: GPIO1" name="ALT5_GPIO1_IO5" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D05 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO5" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO05 of instance: GPIO7" name="ALT10_gpio7_IO5" start="0xA" />
       </BitField>
@@ -50647,7 +50647,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA06 of instance: SEMC" name="ALT0_semc_DATA6" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM2_PWM0_A of instance: FLEXPWM2" name="ALT1_flexpwm2_PWMA0" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO06 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO6" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO06 of instance: GPIO1" name="ALT5_GPIO1_IO6" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D06 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO6" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO06 of instance: GPIO7" name="ALT10_gpio7_IO6" start="0xA" />
       </BitField>
@@ -50660,7 +50660,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA07 of instance: SEMC" name="ALT0_semc_DATA7" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM2_PWM0_B of instance: FLEXPWM2" name="ALT1_flexpwm2_PWMB0" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO07 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO7" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO07 of instance: GPIO1" name="ALT5_GPIO1_IO7" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D07 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO7" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO07 of instance: GPIO7" name="ALT10_gpio7_IO7" start="0xA" />
       </BitField>
@@ -50673,7 +50673,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DM00 of instance: SEMC" name="ALT0_semc_DM0" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM2_PWM1_A of instance: FLEXPWM2" name="ALT1_flexpwm2_PWMA1" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO08 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO8" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO08 of instance: GPIO1" name="ALT5_GPIO1_IO8" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D08 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO8" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO08 of instance: GPIO7" name="ALT10_gpio7_IO8" start="0xA" />
       </BitField>
@@ -50687,7 +50687,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR00 of instance: SEMC" name="ALT0_semc_ADDR0" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM2_PWM1_B of instance: FLEXPWM2" name="ALT1_flexpwm2_PWMB1" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: GPT5_CAPTURE1 of instance: GPT5" name="ALT2_gpt5_CAPTURE1" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO09 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO9" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO09 of instance: GPIO1" name="ALT5_GPIO1_IO9" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D09 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO9" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO09 of instance: GPIO7" name="ALT10_gpio7_IO9" start="0xA" />
       </BitField>
@@ -50701,7 +50701,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR01 of instance: SEMC" name="ALT0_semc_ADDR1" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM2_PWM2_A of instance: FLEXPWM2" name="ALT1_flexpwm2_PWMA2" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: GPT5_CAPTURE2 of instance: GPT5" name="ALT2_gpt5_CAPTURE2" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO10 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO10" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO10 of instance: GPIO1" name="ALT5_GPIO1_IO10" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D10 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO10" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO10 of instance: GPIO7" name="ALT10_gpio7_IO10" start="0xA" />
       </BitField>
@@ -50715,7 +50715,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR02 of instance: SEMC" name="ALT0_semc_ADDR2" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM2_PWM2_B of instance: FLEXPWM2" name="ALT1_flexpwm2_PWMB2" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: GPT5_COMPARE1 of instance: GPT5" name="ALT2_gpt5_COMPARE1" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO11 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO11" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO11 of instance: GPIO1" name="ALT5_GPIO1_IO11" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D11 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO11" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO11 of instance: GPIO7" name="ALT10_gpio7_IO11" start="0xA" />
       </BitField>
@@ -50729,7 +50729,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR03 of instance: SEMC" name="ALT0_semc_ADDR3" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: XBAR1_INOUT04 of instance: XBAR1" name="ALT1_XBAR1_INOUT4" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: GPT5_COMPARE2 of instance: GPT5" name="ALT2_gpt5_COMPARE2" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO12 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO12" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO12 of instance: GPIO1" name="ALT5_GPIO1_IO12" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D12 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO12" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO12 of instance: GPIO7" name="ALT10_gpio7_IO12" start="0xA" />
       </BitField>
@@ -50743,7 +50743,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR04 of instance: SEMC" name="ALT0_semc_ADDR4" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: XBAR1_INOUT05 of instance: XBAR1" name="ALT1_XBAR1_INOUT5" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: GPT5_COMPARE3 of instance: GPT5" name="ALT2_gpt5_COMPARE3" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO13 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO13" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO13 of instance: GPIO1" name="ALT5_GPIO1_IO13" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D13 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO13" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO13 of instance: GPIO7" name="ALT10_gpio7_IO13" start="0xA" />
       </BitField>
@@ -50757,7 +50757,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR05 of instance: SEMC" name="ALT0_semc_ADDR5" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: XBAR1_INOUT06 of instance: XBAR1" name="ALT1_XBAR1_INOUT6" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: GPT5_CLK of instance: GPT5" name="ALT2_gpt5_CLK" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO14 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO14" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO14 of instance: GPIO1" name="ALT5_GPIO1_IO14" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D14 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO14" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO14 of instance: GPIO7" name="ALT10_gpio7_IO14" start="0xA" />
       </BitField>
@@ -50770,7 +50770,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR06 of instance: SEMC" name="ALT0_semc_ADDR6" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: XBAR1_INOUT07 of instance: XBAR1" name="ALT1_XBAR1_INOUT7" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO15 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO15" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO15 of instance: GPIO1" name="ALT5_GPIO1_IO15" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D15 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO15" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO15 of instance: GPIO7" name="ALT10_gpio7_IO15" start="0xA" />
       </BitField>
@@ -50783,7 +50783,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR07 of instance: SEMC" name="ALT0_semc_ADDR7" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: XBAR1_INOUT08 of instance: XBAR1" name="ALT1_XBAR1_INOUT8" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO16 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO16" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO16 of instance: GPIO1" name="ALT5_GPIO1_IO16" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D16 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO16" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO16 of instance: GPIO7" name="ALT10_gpio7_IO16" start="0xA" />
       </BitField>
@@ -50797,7 +50797,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR08 of instance: SEMC" name="ALT0_semc_ADDR8" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM4_PWM3_A of instance: FLEXPWM4" name="ALT1_flexpwm4_PWMA3" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: TMR1_TIMER0 of instance: TMR1" name="ALT2_qtimer1_TIMER0" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO17 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO17" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO17 of instance: GPIO1" name="ALT5_GPIO1_IO17" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D17 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO17" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO17 of instance: GPIO7" name="ALT10_gpio7_IO17" start="0xA" />
       </BitField>
@@ -50811,7 +50811,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR09 of instance: SEMC" name="ALT0_semc_ADDR9" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM4_PWM3_B of instance: FLEXPWM4" name="ALT1_flexpwm4_PWMB3" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: TMR2_TIMER0 of instance: TMR2" name="ALT2_qtimer2_TIMER0" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO18 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO18" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO18 of instance: GPIO1" name="ALT5_GPIO1_IO18" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D18 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO18" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO18 of instance: GPIO7" name="ALT10_gpio7_IO18" start="0xA" />
       </BitField>
@@ -50825,7 +50825,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR11 of instance: SEMC" name="ALT0_semc_ADDR11" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM2_PWM3_A of instance: FLEXPWM2" name="ALT1_flexpwm2_PWMA3" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: TMR3_TIMER0 of instance: TMR3" name="ALT2_qtimer3_TIMER0" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO19 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO19" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO19 of instance: GPIO1" name="ALT5_GPIO1_IO19" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D19 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO19" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO19 of instance: GPIO7" name="ALT10_gpio7_IO19" start="0xA" />
       </BitField>
@@ -50839,7 +50839,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR12 of instance: SEMC" name="ALT0_semc_ADDR12" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM2_PWM3_B of instance: FLEXPWM2" name="ALT1_flexpwm2_PWMB3" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: TMR4_TIMER0 of instance: TMR4" name="ALT2_qtimer4_TIMER0" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO20 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO20" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO20 of instance: GPIO1" name="ALT5_GPIO1_IO20" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D20 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO20" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO20 of instance: GPIO7" name="ALT10_gpio7_IO20" start="0xA" />
       </BitField>
@@ -50852,7 +50852,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_BA0 of instance: SEMC" name="ALT0_semc_BA0" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM3_PWM3_A of instance: FLEXPWM3" name="ALT1_flexpwm3_PWMA3" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO21 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO21" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO21 of instance: GPIO1" name="ALT5_GPIO1_IO21" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D21 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO21" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO21 of instance: GPIO7" name="ALT10_gpio7_IO21" start="0xA" />
       </BitField>
@@ -50865,7 +50865,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_BA1 of instance: SEMC" name="ALT0_semc_BA1" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM3_PWM3_B of instance: FLEXPWM3" name="ALT1_flexpwm3_PWMB3" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO22 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO22" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO22 of instance: GPIO1" name="ALT5_GPIO1_IO22" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D22 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO22" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO22 of instance: GPIO7" name="ALT10_gpio7_IO22" start="0xA" />
       </BitField>
@@ -50878,7 +50878,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_ADDR10 of instance: SEMC" name="ALT0_semc_ADDR10" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM1_PWM0_A of instance: FLEXPWM1" name="ALT1_flexpwm1_PWMA0" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO23 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO23" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO23 of instance: GPIO1" name="ALT5_GPIO1_IO23" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D23 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO23" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO23 of instance: GPIO7" name="ALT10_gpio7_IO23" start="0xA" />
       </BitField>
@@ -50891,7 +50891,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_CAS of instance: SEMC" name="ALT0_semc_CAS" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM1_PWM0_B of instance: FLEXPWM1" name="ALT1_flexpwm1_PWMB0" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO24 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO24" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO24 of instance: GPIO1" name="ALT5_GPIO1_IO24" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D24 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO24" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO24 of instance: GPIO7" name="ALT10_gpio7_IO24" start="0xA" />
       </BitField>
@@ -50904,7 +50904,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_RAS of instance: SEMC" name="ALT0_semc_RAS" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM1_PWM1_A of instance: FLEXPWM1" name="ALT1_flexpwm1_PWMA1" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO25 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO25" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO25 of instance: GPIO1" name="ALT5_GPIO1_IO25" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D25 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO25" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO25 of instance: GPIO7" name="ALT10_gpio7_IO25" start="0xA" />
       </BitField>
@@ -50917,7 +50917,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_CLK of instance: SEMC" name="ALT0_semc_CLK" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM1_PWM1_B of instance: FLEXPWM1" name="ALT1_flexpwm1_PWMB1" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO26 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO26" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO26 of instance: GPIO1" name="ALT5_GPIO1_IO26" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D26 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO26" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO26 of instance: GPIO7" name="ALT10_gpio7_IO26" start="0xA" />
       </BitField>
@@ -50930,7 +50930,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_CKE of instance: SEMC" name="ALT0_semc_CKE" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM1_PWM2_A of instance: FLEXPWM1" name="ALT1_flexpwm1_PWMA2" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO27 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO27" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO27 of instance: GPIO1" name="ALT5_GPIO1_IO27" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D27 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO27" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO27 of instance: GPIO7" name="ALT10_gpio7_IO27" start="0xA" />
       </BitField>
@@ -50943,7 +50943,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_WE of instance: SEMC" name="ALT0_semc_WE" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM1_PWM2_B of instance: FLEXPWM1" name="ALT1_flexpwm1_PWMB2" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO28 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO28" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO28 of instance: GPIO1" name="ALT5_GPIO1_IO28" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D28 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO28" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO28 of instance: GPIO7" name="ALT10_gpio7_IO28" start="0xA" />
       </BitField>
@@ -50956,7 +50956,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_CS0 of instance: SEMC" name="ALT0_semc_CS0" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM3_PWM0_A of instance: FLEXPWM3" name="ALT1_flexpwm3_PWMA0" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO29 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO29" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO29 of instance: GPIO1" name="ALT5_GPIO1_IO29" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D29 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO29" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO29 of instance: GPIO7" name="ALT10_gpio7_IO29" start="0xA" />
       </BitField>
@@ -50969,7 +50969,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA08 of instance: SEMC" name="ALT0_semc_DATA8" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM3_PWM0_B of instance: FLEXPWM3" name="ALT1_flexpwm3_PWMB0" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO30 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO30" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO30 of instance: GPIO1" name="ALT5_GPIO1_IO30" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D30 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO30" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO30 of instance: GPIO7" name="ALT10_gpio7_IO30" start="0xA" />
       </BitField>
@@ -50982,7 +50982,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA09 of instance: SEMC" name="ALT0_semc_DATA9" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM3_PWM1_A of instance: FLEXPWM3" name="ALT1_flexpwm3_PWMA1" start="0x1" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX1_IO31 of instance: GPIO_MUX1" name="ALT5_gpio_mux1_IO31" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO1_IO31 of instance: GPIO1" name="ALT5_GPIO1_IO31" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO1_D31 of instance: FLEXIO1" name="ALT8_flexio1_FLEXIO31" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO7_IO31 of instance: GPIO7" name="ALT10_gpio7_IO31" start="0xA" />
       </BitField>
@@ -51056,6 +51056,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA15 of instance: SEMC" name="ALT0_semc_DATA15" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: XBAR1_INOUT11 of instance: XBAR1" name="ALT1_XBAR1_INOUT11" start="0x1" />
         <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX2_IO05 of instance: GPIO_MUX2" name="ALT5_gpio_mux2_IO5" start="0x5" />
+        <Enum description="Select mux mode: ALT7 mux port: SRC_SYSTEM_RESET of instance: SRC" name="ALT7_src_SYSTEM_RESET" start="0x7" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO8_IO05 of instance: GPIO8" name="ALT10_gpio8_IO5" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -51069,6 +51070,7 @@
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM1_PWM3_A of instance: FLEXPWM1" name="ALT1_flexpwm1_PWMA3" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: TMR1_TIMER1 of instance: TMR1" name="ALT2_qtimer1_TIMER1" start="0x2" />
         <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX2_IO06 of instance: GPIO_MUX2" name="ALT5_gpio_mux2_IO6" start="0x5" />
+        <Enum description="Select mux mode: ALT7 mux port: SRC_EARLY_RESET of instance: SRC" name="ALT7_src_EARLY_RESET" start="0x7" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO8_IO06 of instance: GPIO8" name="ALT10_gpio8_IO6" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -51082,6 +51084,7 @@
         <Enum description="Select mux mode: ALT1 mux port: FLEXPWM1_PWM3_B of instance: FLEXPWM1" name="ALT1_flexpwm1_PWMB3" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: TMR2_TIMER1 of instance: TMR2" name="ALT2_qtimer2_TIMER1" start="0x2" />
         <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX2_IO07 of instance: GPIO_MUX2" name="ALT5_gpio_mux2_IO7" start="0x5" />
+        <Enum description="Select mux mode: ALT7 mux port: SRC_WAKEUPMIX_RESET of instance: SRC" name="ALT7_src_WAKEUPMIX_RESET" start="0x7" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO8_IO07 of instance: GPIO8" name="ALT10_gpio8_IO7" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -51125,6 +51128,7 @@
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_EMC_B2_00 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_EMC_B2_00" reset_mask="0xFFFFFFFF" reset_value="0x5" size="4" start="+0xB8">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SEMC_DATA16 of instance: SEMC" name="ALT0_semc_DATA16" start="0" />
+        <Enum description="Select mux mode: ALT1 mux port: CCM_ENET_REF_CLK_25 of instance: CCM" name="ALT1_CCM_ENET_REF_CLK_25" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: TMR3_TIMER1 of instance: TMR3" name="ALT2_qtimer3_TIMER1" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART6_CTS_B of instance: LPUART6" name="ALT3_lpuart6_CTS_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: FLEXSPI2_B_DATA06 of instance: FLEXSPI2" name="ALT4_flexspi2_B_DATA6" start="0x4" />
@@ -51227,7 +51231,7 @@
         <Enum description="Select mux mode: ALT6 mux port: XBAR1_INOUT25 of instance: XBAR1" name="ALT6_XBAR1_INOUT25" start="0x6" />
         <Enum description="Select mux mode: ALT7 mux port: ENET_1G_RX_CLK of instance: ENET_1G" name="ALT7_enet_1g_RX_CLK" start="0x7" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI3_PCS0 of instance: LPSPI3" name="ALT8_lpspi3_PCS0" start="0x8" />
-        <Enum description="Select mux mode: ALT9 mux port: PIT1_TRIGGER0 of instance: PIT1" name="ALT9_pit1_TRIGGER0" start="0x9" />
+        <Enum description="Select mux mode: ALT9 mux port: PIT1_TRIGGER00 of instance: PIT1" name="ALT9_pit1_TRIGGER00" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO8_IO15 of instance: GPIO8" name="ALT10_gpio8_IO15" start="0xA" />
         <Enum description="Select mux mode: ALT11 mux port: FLEXPWM3_PWM2_B of instance: FLEXPWM3" name="ALT11_flexpwm3_PWMB2" start="0xB" />
       </BitField>
@@ -51247,7 +51251,7 @@
         <Enum description="Select mux mode: ALT6 mux port: XBAR1_INOUT26 of instance: XBAR1" name="ALT6_XBAR1_INOUT26" start="0x6" />
         <Enum description="Select mux mode: ALT7 mux port: ENET_1G_TX_ER of instance: ENET_1G" name="ALT7_enet_1g_TX_ER" start="0x7" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI3_SOUT of instance: LPSPI3" name="ALT8_lpspi3_SDO" start="0x8" />
-        <Enum description="Select mux mode: ALT9 mux port: PIT1_TRIGGER1 of instance: PIT1" name="ALT9_pit1_TRIGGER1" start="0x9" />
+        <Enum description="Select mux mode: ALT9 mux port: PIT1_TRIGGER01 of instance: PIT1" name="ALT9_pit1_TRIGGER01" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO8_IO16 of instance: GPIO8" name="ALT10_gpio8_IO16" start="0xA" />
         <Enum description="Select mux mode: ALT11 mux port: FLEXPWM3_PWM3_A of instance: FLEXPWM3" name="ALT11_flexpwm3_PWMA3" start="0xB" />
       </BitField>
@@ -51267,7 +51271,7 @@
         <Enum description="Select mux mode: ALT6 mux port: XBAR1_INOUT27 of instance: XBAR1" name="ALT6_XBAR1_INOUT27" start="0x6" />
         <Enum description="Select mux mode: ALT7 mux port: ENET_1G_RX_DATA03 of instance: ENET_1G" name="ALT7_ENET_1G_RX_DATA3" start="0x7" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI3_SIN of instance: LPSPI3" name="ALT8_lpspi3_SDI" start="0x8" />
-        <Enum description="Select mux mode: ALT9 mux port: PIT1_TRIGGER2 of instance: PIT1" name="ALT9_pit1_TRIGGER2" start="0x9" />
+        <Enum description="Select mux mode: ALT9 mux port: PIT1_TRIGGER02 of instance: PIT1" name="ALT9_pit1_TRIGGER02" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO8_IO17 of instance: GPIO8" name="ALT10_gpio8_IO17" start="0xA" />
         <Enum description="Select mux mode: ALT11 mux port: FLEXPWM3_PWM3_B of instance: FLEXPWM3" name="ALT11_flexpwm3_PWMB3" start="0xB" />
       </BitField>
@@ -51287,7 +51291,7 @@
         <Enum description="Select mux mode: ALT6 mux port: XBAR1_INOUT28 of instance: XBAR1" name="ALT6_XBAR1_INOUT28" start="0x6" />
         <Enum description="Select mux mode: ALT7 mux port: ENET_1G_RX_DATA02 of instance: ENET_1G" name="ALT7_ENET_1G_RX_DATA2" start="0x7" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI3_PCS1 of instance: LPSPI3" name="ALT8_lpspi3_PCS1" start="0x8" />
-        <Enum description="Select mux mode: ALT9 mux port: PIT1_TRIGGER3 of instance: PIT1" name="ALT9_pit1_TRIGGER3" start="0x9" />
+        <Enum description="Select mux mode: ALT9 mux port: PIT1_TRIGGER03 of instance: PIT1" name="ALT9_pit1_TRIGGER03" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO8_IO18 of instance: GPIO8" name="ALT10_gpio8_IO18" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -51391,7 +51395,6 @@
         <Enum description="Select mux mode: ALT4 mux port: FLEXSPI2_A_DATA01 of instance: FLEXSPI2" name="ALT4_flexspi2_A_DATA1" start="0x4" />
         <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX2_IO24 of instance: GPIO_MUX2" name="ALT5_gpio_mux2_IO24" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: XBAR1_INOUT34 of instance: XBAR1" name="ALT6_XBAR1_INOUT34" start="0x6" />
-        <Enum description="Select mux mode: ALT7 mux port: SFA_ipp_do_atx_clk_under_test of instance: sfa" name="ALT7_sfa_ipp_do_atx_clk_under_test" start="0x7" />
         <Enum description="Select mux mode: ALT9 mux port: TMR2_TIMER1 of instance: TMR2" name="ALT9_qtimer2_TIMER1" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO8_IO24 of instance: GPIO8" name="ALT10_gpio8_IO24" start="0xA" />
       </BitField>
@@ -51542,7 +51545,7 @@
         <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX3_IO01 of instance: GPIO_MUX3" name="ALT5_gpio_mux3_IO1" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPUART8_TXD of instance: LPUART8" name="ALT6_lpuart8_TX" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO2_D02 of instance: FLEXIO2" name="ALT8_flexio2_FLEXIO2" start="0x8" />
-        <Enum description="Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC1 of instance: VIDEO_MUX" name="ALT9_video_mux_EXT_DCIC1" start="0x9" />
+        <Enum description="Select mux mode: ALT9 mux port: MIPI_DSI_DCIC of instance: VIDEO_MUX" name="ALT9_MIPI_DSI_DCIC" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO9_IO01 of instance: GPIO9" name="ALT10_gpio9_IO1" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -51559,7 +51562,7 @@
         <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX3_IO02 of instance: GPIO_MUX3" name="ALT5_gpio_mux3_IO2" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPUART8_RXD of instance: LPUART8" name="ALT6_lpuart8_RX" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO2_D03 of instance: FLEXIO2" name="ALT8_flexio2_FLEXIO3" start="0x8" />
-        <Enum description="Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC2 of instance: VIDEO_MUX" name="ALT9_video_mux_EXT_DCIC2" start="0x9" />
+        <Enum description="Select mux mode: ALT9 mux port: PCSI_DCIC of instance: VIDEO_MUX" name="ALT9_PCSI_DCIC" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO9_IO02 of instance: GPIO9" name="ALT10_gpio9_IO2" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -51720,7 +51723,7 @@
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_AD_13 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_AD_13" reset_mask="0xFFFFFFFF" reset_value="0x5" size="4" start="+0x140">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: SPDIF_SR_CLK of instance: SPDIF" name="ALT0_spdif_SR_CLK" start="0" />
-        <Enum description="Select mux mode: ALT1 mux port: PIT1_TRIGGER0 of instance: PIT1" name="ALT1_pit1_TRIGGER0" start="0x1" />
+        <Enum description="Select mux mode: ALT1 mux port: PIT1_TRIGGER00 of instance: PIT1" name="ALT1_PIT1_TRIGGER00" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: GPT1_CAPTURE2 of instance: GPT1" name="ALT2_gpt1_CAPTURE2" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: FLEXSPI1_B_DATA02 of instance: FLEXSPI1" name="ALT3_flexspi1_B_DATA2" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: VIDEO_MUX_CSI_MCLK of instance: VIDEO_MUX" name="ALT4_video_mux_CSI_MCLK" start="0x4" />
@@ -51744,6 +51747,7 @@
         <Enum description="Select mux mode: ALT4 mux port: VIDEO_MUX_CSI_VSYNC of instance: VIDEO_MUX" name="ALT4_video_mux_CSI_VSYNC" start="0x4" />
         <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX3_IO13 of instance: GPIO_MUX3" name="ALT5_gpio_mux3_IO13" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO2_D14 of instance: FLEXIO2" name="ALT8_flexio2_FLEXIO14" start="0x8" />
+        <Enum description="Select mux mode: ALT9 mux port: CCM_ENET_REF_CLK_25 of instance: CCM" name="ALT9_CCM_ENET_REF_CLK_25" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO9_IO13 of instance: GPIO9" name="ALT10_gpio9_IO13" start="0xA" />
         <Enum description="Select mux mode: ALT11 mux port: FLEXPWM3_PWM0_X of instance: FLEXPWM3" name="ALT11_flexpwm3_PWMX0" start="0xB" />
       </BitField>
@@ -51989,7 +51993,7 @@
         <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX3_IO27 of instance: GPIO_MUX3" name="ALT5_gpio_mux3_IO27" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: KPP_ROW03 of instance: KPP" name="ALT6_kpp_ROW3" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO2_D28 of instance: FLEXIO2" name="ALT8_flexio2_FLEXIO28" start="0x8" />
-        <Enum description="Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC1 of instance: VIDEO_MUX" name="ALT9_video_mux_EXT_DCIC1" start="0x9" />
+        <Enum description="Select mux mode: ALT9 mux port: MIPI_DSI_DCIC of instance: VIDEO_MUX" name="ALT9_MIPI_DSI_DCIC" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO9_IO27 of instance: GPIO9" name="ALT10_gpio9_IO27" start="0xA" />
         <Enum description="Select mux mode: ALT11 mux port: USDHC2_VSELECT of instance: USDHC2" name="ALT11_usdhc2_VSELECT" start="0xB" />
       </BitField>
@@ -52006,7 +52010,7 @@
         <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX3_IO28 of instance: GPIO_MUX3" name="ALT5_gpio_mux3_IO28" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: KPP_COL03 of instance: KPP" name="ALT6_kpp_COL3" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXIO2_D29 of instance: FLEXIO2" name="ALT8_flexio2_FLEXIO29" start="0x8" />
-        <Enum description="Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC2 of instance: VIDEO_MUX" name="ALT9_video_mux_EXT_DCIC2" start="0x9" />
+        <Enum description="Select mux mode: ALT9 mux port: PCSI_DCIC of instance: VIDEO_MUX" name="ALT9_PCSI_DCIC" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO9_IO28 of instance: GPIO9" name="ALT10_gpio9_IO28" start="0xA" />
         <Enum description="Select mux mode: ALT11 mux port: USDHC2_RESET_B of instance: USDHC2" name="ALT11_usdhc2_RESET_B" start="0xB" />
       </BitField>
@@ -52071,7 +52075,7 @@
         <Enum description="Select mux mode: ALT1 mux port: USBPHY1_OTG_ID of instance: USBPHY1" name="ALT1_usbphy1_OTG_ID" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: XBAR1_INOUT17 of instance: XBAR1" name="ALT2_XBAR1_INOUT17" start="0x2" />
         <Enum description="Select mux mode: ALT4 mux port: USDHC1_WP of instance: USDHC1" name="ALT4_usdhc1_WP" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO00 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO0" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO00 of instance: GPIO4" name="ALT5_GPIO4_IO0" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: KPP_COL01 of instance: KPP" name="ALT6_kpp_COL1" start="0x6" />
         <Enum description="Select mux mode: ALT9 mux port: ENET_1G_MDIO of instance: ENET_1G" name="ALT9_enet_1g_MDIO" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO00 of instance: GPIO10" name="ALT10_gpio10_IO0" start="0xA" />
@@ -52087,7 +52091,7 @@
         <Enum description="Select mux mode: ALT1 mux port: USB_OTG1_PWR of instance: USB" name="ALT1_usb_OTG1_PWR" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: XBAR1_INOUT18 of instance: XBAR1" name="ALT2_XBAR1_INOUT18" start="0x2" />
         <Enum description="Select mux mode: ALT4 mux port: USDHC1_VSELECT of instance: USDHC1" name="ALT4_usdhc1_VSELECT" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO01 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO1" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO01 of instance: GPIO4" name="ALT5_GPIO4_IO1" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: KPP_ROW00 of instance: KPP" name="ALT6_kpp_ROW0" start="0x6" />
         <Enum description="Select mux mode: ALT9 mux port: WDOG1_ANY of instance: WDOG1" name="ALT9_WDOG1_ANY" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO01 of instance: GPIO10" name="ALT10_gpio10_IO1" start="0xA" />
@@ -52103,7 +52107,7 @@
         <Enum description="Select mux mode: ALT1 mux port: USB_OTG1_OC of instance: USB" name="ALT1_usb_OTG1_OC" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: XBAR1_INOUT19 of instance: XBAR1" name="ALT2_XBAR1_INOUT19" start="0x2" />
         <Enum description="Select mux mode: ALT4 mux port: USDHC1_RESET_B of instance: USDHC1" name="ALT4_usdhc1_RESET_B" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO02 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO2" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO02 of instance: GPIO4" name="ALT5_GPIO4_IO2" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: KPP_COL00 of instance: KPP" name="ALT6_kpp_COL0" start="0x6" />
         <Enum description="Select mux mode: ALT9 mux port: FLEXSPI1_B_SS1_B of instance: FLEXSPI1" name="ALT9_flexspi1_B_SS1_B" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO02 of instance: GPIO10" name="ALT10_gpio10_IO2" start="0xA" />
@@ -52118,7 +52122,7 @@
         <Enum description="Select mux mode: ALT0 mux port: USDHC1_CMD of instance: USDHC1" name="ALT0_usdhc1_CMD" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: XBAR1_INOUT20 of instance: XBAR1" name="ALT2_XBAR1_INOUT20" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: GPT4_CAPTURE1 of instance: GPT4" name="ALT3_gpt4_CAPTURE1" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO03 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO3" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO03 of instance: GPIO4" name="ALT5_GPIO4_IO3" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: FLEXSPI2_A_SS0_B of instance: FLEXSPI2" name="ALT6_flexspi2_A_SS0_B" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: KPP_ROW07 of instance: KPP" name="ALT8_kpp_ROW7" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO03 of instance: GPIO10" name="ALT10_gpio10_IO3" start="0xA" />
@@ -52133,7 +52137,7 @@
         <Enum description="Select mux mode: ALT0 mux port: USDHC1_CLK of instance: USDHC1" name="ALT0_usdhc1_CLK" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: XBAR1_INOUT21 of instance: XBAR1" name="ALT2_XBAR1_INOUT21" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: GPT4_CAPTURE2 of instance: GPT4" name="ALT3_gpt4_CAPTURE2" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO04 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO4" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO04 of instance: GPIO4" name="ALT5_GPIO4_IO4" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: FLEXSPI2_A_SCLK of instance: FLEXSPI2" name="ALT6_flexspi2_A_SCLK" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: KPP_COL07 of instance: KPP" name="ALT8_kpp_COL7" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO04 of instance: GPIO10" name="ALT10_gpio10_IO4" start="0xA" />
@@ -52148,7 +52152,7 @@
         <Enum description="Select mux mode: ALT0 mux port: USDHC1_DATA0 of instance: USDHC1" name="ALT0_usdhc1_DATA0" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: XBAR1_INOUT22 of instance: XBAR1" name="ALT2_XBAR1_INOUT22" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: GPT4_COMPARE1 of instance: GPT4" name="ALT3_gpt4_COMPARE1" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO05 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO5" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO05 of instance: GPIO4" name="ALT5_GPIO4_IO5" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: FLEXSPI2_A_DATA00 of instance: FLEXSPI2" name="ALT6_flexspi2_A_DATA0" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: KPP_ROW06 of instance: KPP" name="ALT8_kpp_ROW6" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: FLEXSPI1_A_SS1_B of instance: FLEXSPI1" name="ALT9_flexspi1_A_SS1_B" start="0x9" />
@@ -52164,7 +52168,7 @@
         <Enum description="Select mux mode: ALT0 mux port: USDHC1_DATA1 of instance: USDHC1" name="ALT0_usdhc1_DATA1" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: XBAR1_INOUT23 of instance: XBAR1" name="ALT2_XBAR1_INOUT23" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: GPT4_COMPARE2 of instance: GPT4" name="ALT3_gpt4_COMPARE2" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO06 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO6" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO06 of instance: GPIO4" name="ALT5_GPIO4_IO6" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: FLEXSPI2_A_DATA01 of instance: FLEXSPI2" name="ALT6_flexspi2_A_DATA1" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: KPP_COL06 of instance: KPP" name="ALT8_kpp_COL6" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: FLEXSPI1_B_SS1_B of instance: FLEXSPI1" name="ALT9_flexspi1_B_SS1_B" start="0x9" />
@@ -52180,7 +52184,7 @@
         <Enum description="Select mux mode: ALT0 mux port: USDHC1_DATA2 of instance: USDHC1" name="ALT0_usdhc1_DATA2" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: XBAR1_INOUT24 of instance: XBAR1" name="ALT2_XBAR1_INOUT24" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: GPT4_COMPARE3 of instance: GPT4" name="ALT3_gpt4_COMPARE3" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO07 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO7" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO07 of instance: GPIO4" name="ALT5_GPIO4_IO7" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: FLEXSPI2_A_DATA02 of instance: FLEXSPI2" name="ALT6_flexspi2_A_DATA2" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXSPI1_B_SS0_B of instance: FLEXSPI1" name="ALT8_flexspi1_B_SS0_B" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: ENET_QOS_1588_EVENT2_AUX_IN of instance: ENET_QOS" name="ALT9_enet_qos_1588_EVENT2_AUX_IN" start="0x9" />
@@ -52196,7 +52200,7 @@
         <Enum description="Select mux mode: ALT0 mux port: USDHC1_DATA3 of instance: USDHC1" name="ALT0_usdhc1_DATA3" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: XBAR1_INOUT25 of instance: XBAR1" name="ALT2_XBAR1_INOUT25" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: GPT4_CLK of instance: GPT4" name="ALT3_gpt4_CLK" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO08 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO8" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO08 of instance: GPIO4" name="ALT5_GPIO4_IO8" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: FLEXSPI2_A_DATA03 of instance: FLEXSPI2" name="ALT6_flexspi2_A_DATA3" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: FLEXSPI1_B_DQS of instance: FLEXSPI1" name="ALT8_flexspi1_B_DQS" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: ENET_QOS_1588_EVENT3_AUX_IN of instance: ENET_QOS" name="ALT9_enet_qos_1588_EVENT3_AUX_IN" start="0x9" />
@@ -52214,7 +52218,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_RX_EN of instance: ENET_1G" name="ALT2_enet_1g_RX_EN" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART9_TXD of instance: LPUART9" name="ALT3_lpuart9_TX" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: LPSPI4_SCK of instance: LPSPI4" name="ALT4_lpspi4_SCK" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO09 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO9" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO09 of instance: GPIO4" name="ALT5_GPIO4_IO9" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO09 of instance: GPIO10" name="ALT10_gpio10_IO9" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -52229,7 +52233,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_RX_CLK of instance: ENET_1G" name="ALT2_enet_1g_RX_CLK" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART9_RXD of instance: LPUART9" name="ALT3_lpuart9_RX" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: LPSPI4_PCS0 of instance: LPSPI4" name="ALT4_lpspi4_PCS0" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO10 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO10" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO10 of instance: GPIO4" name="ALT5_GPIO4_IO10" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO10 of instance: GPIO10" name="ALT10_gpio10_IO10" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -52244,7 +52248,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_RX_DATA00 of instance: ENET_1G" name="ALT2_ENET_1G_RX_DATA0" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART9_CTS_B of instance: LPUART9" name="ALT3_lpuart9_CTS_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: LPSPI4_SOUT of instance: LPSPI4" name="ALT4_lpspi4_SDO" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO11 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO11" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO11 of instance: GPIO4" name="ALT5_GPIO4_IO11" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO11 of instance: GPIO10" name="ALT10_gpio10_IO11" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -52259,7 +52263,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_RX_DATA01 of instance: ENET_1G" name="ALT2_ENET_1G_RX_DATA1" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART9_RTS_B of instance: LPUART9" name="ALT3_lpuart9_RTS_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: LPSPI4_SIN of instance: LPSPI4" name="ALT4_lpspi4_SDI" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO12 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO12" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO12 of instance: GPIO4" name="ALT5_GPIO4_IO12" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO12 of instance: GPIO10" name="ALT10_gpio10_IO12" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -52274,7 +52278,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_RX_DATA02 of instance: ENET_1G" name="ALT2_ENET_1G_RX_DATA2" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: FLEXSPI1_A_SS1_B of instance: FLEXSPI1" name="ALT3_flexspi1_A_SS1_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: LPSPI4_PCS1 of instance: LPSPI4" name="ALT4_lpspi4_PCS1" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO13 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO13" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO13 of instance: GPIO4" name="ALT5_GPIO4_IO13" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO13 of instance: GPIO10" name="ALT10_gpio10_IO13" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -52289,7 +52293,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_RX_DATA03 of instance: ENET_1G" name="ALT2_ENET_1G_RX_DATA3" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: FLEXSPI1_B_SS0_B of instance: FLEXSPI1" name="ALT3_flexspi1_B_SS0_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: LPSPI4_PCS2 of instance: LPSPI4" name="ALT4_lpspi4_PCS2" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO14 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO14" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO14 of instance: GPIO4" name="ALT5_GPIO4_IO14" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO14 of instance: GPIO10" name="ALT10_gpio10_IO14" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -52304,7 +52308,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_TX_DATA03 of instance: ENET_1G" name="ALT2_ENET_1G_TX_DATA3" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPSPI4_PCS3 of instance: LPSPI4" name="ALT3_lpspi4_PCS3" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: GPT6_CAPTURE1 of instance: GPT6" name="ALT4_gpt6_CAPTURE1" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO15 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO15" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO15 of instance: GPIO4" name="ALT5_GPIO4_IO15" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO15 of instance: GPIO10" name="ALT10_gpio10_IO15" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -52319,7 +52323,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_TX_DATA02 of instance: ENET_1G" name="ALT2_ENET_1G_TX_DATA2" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART3_CTS_B of instance: LPUART3" name="ALT3_lpuart3_CTS_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: GPT6_CAPTURE2 of instance: GPT6" name="ALT4_gpt6_CAPTURE2" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO16 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO16" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO16 of instance: GPIO4" name="ALT5_GPIO4_IO16" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPSPI2_SCK of instance: LPSPI2" name="ALT6_lpspi2_SCK" start="0x6" />
         <Enum description="Select mux mode: ALT9 mux port: ENET_QOS_REF_CLK of instance: ENET_QOS" name="ALT9_CCM_enet_qos_clock_generate_REF_CLK" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO16 of instance: GPIO10" name="ALT10_gpio10_IO16" start="0xA" />
@@ -52336,7 +52340,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_TX_DATA01 of instance: ENET_1G" name="ALT2_ENET_1G_TX_DATA1" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART3_RTS_B of instance: LPUART3" name="ALT3_lpuart3_RTS_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: GPT6_COMPARE1 of instance: GPT6" name="ALT4_gpt6_COMPARE1" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO17 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO17" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO17 of instance: GPIO4" name="ALT5_GPIO4_IO17" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPSPI2_PCS0 of instance: LPSPI2" name="ALT6_lpspi2_PCS0" start="0x6" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO17 of instance: GPIO10" name="ALT10_gpio10_IO17" start="0xA" />
       </BitField>
@@ -52352,7 +52356,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_TX_DATA00 of instance: ENET_1G" name="ALT2_ENET_1G_TX_DATA0" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART5_CTS_B of instance: LPUART5" name="ALT3_lpuart5_CTS_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: GPT6_COMPARE2 of instance: GPT6" name="ALT4_gpt6_COMPARE2" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO18 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO18" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO18 of instance: GPIO4" name="ALT5_GPIO4_IO18" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPSPI2_SOUT of instance: LPSPI2" name="ALT6_lpspi2_SDO" start="0x6" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO18 of instance: GPIO10" name="ALT10_gpio10_IO18" start="0xA" />
       </BitField>
@@ -52368,7 +52372,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_TX_EN of instance: ENET_1G" name="ALT2_enet_1g_TX_EN" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART5_RTS_B of instance: LPUART5" name="ALT3_lpuart5_RTS_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: GPT6_COMPARE3 of instance: GPT6" name="ALT4_gpt6_COMPARE3" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO19 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO19" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO19 of instance: GPIO4" name="ALT5_GPIO4_IO19" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPSPI2_SIN of instance: LPSPI2" name="ALT6_lpspi2_SDI" start="0x6" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO19 of instance: GPIO10" name="ALT10_gpio10_IO19" start="0xA" />
       </BitField>
@@ -52384,7 +52388,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_TX_CLK_IO of instance: ENET_1G" name="ALT2_enet_1g_TX_CLK_IO" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: ENET_1G_REF_CLK of instance: ENET_1G" name="ALT3_enet_1g_REF_CLK" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: GPT6_CLK of instance: GPT6" name="ALT4_gpt6_CLK" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO20 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO20" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO20 of instance: GPIO4" name="ALT5_GPIO4_IO20" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPSPI2_PCS1 of instance: LPSPI2" name="ALT6_lpspi2_PCS1" start="0x6" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO20 of instance: GPIO10" name="ALT10_gpio10_IO20" start="0xA" />
       </BitField>
@@ -52399,7 +52403,7 @@
         <Enum description="Select mux mode: ALT1 mux port: ENET_1G_RX_EN of instance: ENET_1G" name="ALT1_enet_1g_RX_EN" start="0x1" />
         <Enum description="Select mux mode: ALT3 mux port: TMR1_TIMER0 of instance: TMR1" name="ALT3_qtimer1_TIMER0" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT26 of instance: XBAR1" name="ALT4_XBAR1_INOUT26" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO21 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO21" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO21 of instance: GPIO4" name="ALT5_GPIO4_IO21" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_EN of instance: ENET_QOS" name="ALT8_enet_qos_RX_EN" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO21 of instance: GPIO10" name="ALT10_gpio10_IO21" start="0xA" />
       </BitField>
@@ -52415,7 +52419,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_RX_ER of instance: ENET_1G" name="ALT2_enet_1g_RX_ER" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: TMR1_TIMER1 of instance: TMR1" name="ALT3_qtimer1_TIMER1" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT27 of instance: XBAR1" name="ALT4_XBAR1_INOUT27" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO22 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO22" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO22 of instance: GPIO4" name="ALT5_GPIO4_IO22" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_CLK of instance: ENET_QOS" name="ALT8_CCM_enet_qos_clock_generate_RX_CLK" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: ENET_QOS_RX_ER of instance: ENET_QOS" name="ALT9_enet_qos_RX_ER" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO22 of instance: GPIO10" name="ALT10_gpio10_IO22" start="0xA" />
@@ -52432,7 +52436,7 @@
         <Enum description="Select mux mode: ALT2 mux port: LPI2C3_SCL of instance: LPI2C3" name="ALT2_lpi2c3_SCL" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: TMR1_TIMER2 of instance: TMR1" name="ALT3_qtimer1_TIMER2" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT28 of instance: XBAR1" name="ALT4_XBAR1_INOUT28" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO23 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO23" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO23 of instance: GPIO4" name="ALT5_GPIO4_IO23" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_DATA00 of instance: ENET_QOS" name="ALT8_ENET_QOS_RX_DATA0" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPUART1_TXD of instance: LPUART1" name="ALT9_lpuart1_TX" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO23 of instance: GPIO10" name="ALT10_gpio10_IO23" start="0xA" />
@@ -52449,7 +52453,7 @@
         <Enum description="Select mux mode: ALT2 mux port: LPI2C3_SDA of instance: LPI2C3" name="ALT2_lpi2c3_SDA" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: TMR2_TIMER0 of instance: TMR2" name="ALT3_qtimer2_TIMER0" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT29 of instance: XBAR1" name="ALT4_XBAR1_INOUT29" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO24 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO24" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO24 of instance: GPIO4" name="ALT5_GPIO4_IO24" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_DATA01 of instance: ENET_QOS" name="ALT8_ENET_QOS_RX_DATA1" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPUART1_RXD of instance: LPUART1" name="ALT9_lpuart1_RX" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO24 of instance: GPIO10" name="ALT10_gpio10_IO24" start="0xA" />
@@ -52465,7 +52469,7 @@
         <Enum description="Select mux mode: ALT1 mux port: ENET_1G_RX_DATA02 of instance: ENET_1G" name="ALT1_ENET_1G_RX_DATA2" start="0x1" />
         <Enum description="Select mux mode: ALT3 mux port: TMR2_TIMER1 of instance: TMR2" name="ALT3_qtimer2_TIMER1" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT30 of instance: XBAR1" name="ALT4_XBAR1_INOUT30" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO25 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO25" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO25 of instance: GPIO4" name="ALT5_GPIO4_IO25" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_DATA02 of instance: ENET_QOS" name="ALT8_ENET_QOS_RX_DATA2" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI3_SCK of instance: LPSPI3" name="ALT9_lpspi3_SCK" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO25 of instance: GPIO10" name="ALT10_gpio10_IO25" start="0xA" />
@@ -52481,7 +52485,7 @@
         <Enum description="Select mux mode: ALT1 mux port: ENET_1G_RX_DATA03 of instance: ENET_1G" name="ALT1_ENET_1G_RX_DATA3" start="0x1" />
         <Enum description="Select mux mode: ALT3 mux port: TMR2_TIMER2 of instance: TMR2" name="ALT3_qtimer2_TIMER2" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT31 of instance: XBAR1" name="ALT4_XBAR1_INOUT31" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO26 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO26" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO26 of instance: GPIO4" name="ALT5_GPIO4_IO26" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_DATA03 of instance: ENET_QOS" name="ALT8_ENET_QOS_RX_DATA3" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI3_SIN of instance: LPSPI3" name="ALT9_lpspi3_SDI" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO10_IO26 of instance: GPIO10" name="ALT10_gpio10_IO26" start="0xA" />
@@ -52497,7 +52501,7 @@
         <Enum description="Select mux mode: ALT1 mux port: ENET_1G_TX_DATA03 of instance: ENET_1G" name="ALT1_ENET_1G_TX_DATA3" start="0x1" />
         <Enum description="Select mux mode: ALT3 mux port: TMR3_TIMER0 of instance: TMR3" name="ALT3_qtimer3_TIMER0" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT32 of instance: XBAR1" name="ALT4_XBAR1_INOUT32" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO27 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO27" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO27 of instance: GPIO4" name="ALT5_GPIO4_IO27" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG00 of instance: SRC" name="ALT6_src_BT_CFG0" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_DATA03 of instance: ENET_QOS" name="ALT8_ENET_QOS_TX_DATA3" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI3_SOUT of instance: LPSPI3" name="ALT9_lpspi3_SDO" start="0x9" />
@@ -52514,7 +52518,7 @@
         <Enum description="Select mux mode: ALT1 mux port: ENET_1G_TX_DATA02 of instance: ENET_1G" name="ALT1_ENET_1G_TX_DATA2" start="0x1" />
         <Enum description="Select mux mode: ALT3 mux port: TMR3_TIMER1 of instance: TMR3" name="ALT3_qtimer3_TIMER1" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT33 of instance: XBAR1" name="ALT4_XBAR1_INOUT33" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO28 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO28" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO28 of instance: GPIO4" name="ALT5_GPIO4_IO28" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG01 of instance: SRC" name="ALT6_src_BT_CFG1" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_DATA02 of instance: ENET_QOS" name="ALT8_ENET_QOS_TX_DATA2" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI3_PCS0 of instance: LPSPI3" name="ALT9_lpspi3_PCS0" start="0x9" />
@@ -52532,7 +52536,7 @@
         <Enum description="Select mux mode: ALT2 mux port: USDHC1_CD_B of instance: USDHC1" name="ALT2_usdhc1_CD_B" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: TMR3_TIMER2 of instance: TMR3" name="ALT3_qtimer3_TIMER2" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT34 of instance: XBAR1" name="ALT4_XBAR1_INOUT34" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO29 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO29" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO29 of instance: GPIO4" name="ALT5_GPIO4_IO29" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG02 of instance: SRC" name="ALT6_src_BT_CFG2" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_DATA01 of instance: ENET_QOS" name="ALT8_ENET_QOS_TX_DATA1" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI3_PCS1 of instance: LPSPI3" name="ALT9_lpspi3_PCS1" start="0x9" />
@@ -52550,7 +52554,7 @@
         <Enum description="Select mux mode: ALT2 mux port: USDHC1_WP of instance: USDHC1" name="ALT2_usdhc1_WP" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: TMR4_TIMER0 of instance: TMR4" name="ALT3_qtimer4_TIMER0" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT35 of instance: XBAR1" name="ALT4_XBAR1_INOUT35" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO30 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO30" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO30 of instance: GPIO4" name="ALT5_GPIO4_IO30" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG03 of instance: SRC" name="ALT6_src_BT_CFG3" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_DATA00 of instance: ENET_QOS" name="ALT8_ENET_QOS_TX_DATA0" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI3_PCS2 of instance: LPSPI3" name="ALT9_lpspi3_PCS2" start="0x9" />
@@ -52568,7 +52572,7 @@
         <Enum description="Select mux mode: ALT2 mux port: USDHC1_RESET_B of instance: USDHC1" name="ALT2_usdhc1_RESET_B" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: TMR4_TIMER1 of instance: TMR4" name="ALT3_qtimer4_TIMER1" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT36 of instance: XBAR1" name="ALT4_XBAR1_INOUT36" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX4_IO31 of instance: GPIO_MUX4" name="ALT5_gpio_mux4_IO31" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO4_IO31 of instance: GPIO4" name="ALT5_GPIO4_IO31" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG04 of instance: SRC" name="ALT6_src_BT_CFG4" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_EN of instance: ENET_QOS" name="ALT8_enet_qos_TX_EN" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI3_PCS3 of instance: LPSPI3" name="ALT9_lpspi3_PCS3" start="0x9" />
@@ -52586,7 +52590,7 @@
         <Enum description="Select mux mode: ALT2 mux port: ENET_1G_REF_CLK of instance: ENET_1G" name="ALT2_enet_1g_REF_CLK" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: TMR4_TIMER2 of instance: TMR4" name="ALT3_qtimer4_TIMER2" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT37 of instance: XBAR1" name="ALT4_XBAR1_INOUT37" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO00 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO0" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO00 of instance: GPIO5" name="ALT5_GPIO5_IO0" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG05 of instance: SRC" name="ALT6_src_BT_CFG5" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_CLK of instance: ENET_QOS" name="ALT8_CCM_enet_qos_clock_generate_TX_CLK" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: ENET_QOS_REF_CLK of instance: ENET_QOS" name="ALT9_CCM_enet_qos_clock_generate_REF_CLK" start="0x9" />
@@ -52604,7 +52608,7 @@
         <Enum description="Select mux mode: ALT2 mux port: MQS_RIGHT of instance: MQS" name="ALT2_mqs_RIGHT" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: ENET_1G_TX_ER of instance: ENET_1G" name="ALT3_enet_1g_TX_ER" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: SAI1_TX_DATA03 of instance SAI1 as input, and SAI1_RX_DATA01 of instance SAI1 as output" name="ALT4_sai1_TX_DATA3" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO01 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO1" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO01 of instance: GPIO5" name="ALT5_GPIO5_IO1" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG06 of instance: SRC" name="ALT6_src_BT_CFG6" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_ER of instance: ENET_QOS" name="ALT8_enet_qos_TX_ER" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO11_IO01 of instance: GPIO11" name="ALT10_gpio11_IO1" start="0xA" />
@@ -52621,9 +52625,10 @@
         <Enum description="Select mux mode: ALT2 mux port: MQS_LEFT of instance: MQS" name="ALT2_mqs_LEFT" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: WDOG2_B of instance: WDOG2" name="ALT3_WDOG2_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: SAI1_TX_DATA02 of instance SAI1 as input, and SAI1_RX_DATA2 of instance SAI1 as output" name="ALT4_sai1_TX_DATA2" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO02 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO2" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO02 of instance: GPIO5" name="ALT5_GPIO5_IO2" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG07 of instance: SRC" name="ALT6_src_BT_CFG7" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: EWM_OUT_B of instance: EWM" name="ALT8_EWM_OUT_B" start="0x8" />
+        <Enum description="Select mux mode: ALT9 mux port: CCM_ENET_REF_CLK_25 of instance: CCM" name="ALT9_CCM_ENET_REF_CLK_25" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO11_IO02 of instance: GPIO11" name="ALT10_gpio11_IO2" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -52634,10 +52639,10 @@
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_DISP_B2_02 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_DISP_B2_02" reset_mask="0xFFFFFFFF" reset_value="0x5" size="4" start="+0x21C">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: VIDEO_MUX_LCDIF_DATA10 of instance: VIDEO_MUX" name="ALT0_video_mux_LCDIF_DATA10" start="0" />
-        <Enum description="Select mux mode: ALT2 mux port: PIT1_TRIGGER3 of instance: PIT1" name="ALT2_pit1_TRIGGER3" start="0x2" />
+        <Enum description="Select mux mode: ALT2 mux port: PIT1_TRIGGER03 of instance: PIT1" name="ALT2_pit1_TRIGGER03" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: ARM_TRACE00 of instance: ARM" name="ALT3_ARM_TRACE0" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: SAI1_TX_DATA01 of instance SAI1 as input or SAI1_RX_DATA3 of instance SAI as output" name="ALT4_sai1_TX_DATA1" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO03 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO3" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO03 of instance: GPIO5" name="ALT5_GPIO5_IO3" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG08 of instance: SRC" name="ALT6_src_BT_CFG8" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_DATA00 of instance: ENET_QOS" name="ALT8_ENET_QOS_TX_DATA0" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO11_IO03 of instance: GPIO11" name="ALT10_gpio11_IO3" start="0xA" />
@@ -52650,10 +52655,10 @@
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_DISP_B2_03 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_DISP_B2_03" reset_mask="0xFFFFFFFF" reset_value="0x5" size="4" start="+0x220">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: VIDEO_MUX_LCDIF_DATA11 of instance: VIDEO_MUX" name="ALT0_video_mux_LCDIF_DATA11" start="0" />
-        <Enum description="Select mux mode: ALT2 mux port: PIT1_TRIGGER2 of instance: PIT1" name="ALT2_pit1_TRIGGER2" start="0x2" />
+        <Enum description="Select mux mode: ALT2 mux port: PIT1_TRIGGER02 of instance: PIT1" name="ALT2_pit1_TRIGGER02" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: ARM_TRACE01 of instance: ARM" name="ALT3_ARM_TRACE1" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: SAI1_MCLK of instance: SAI1" name="ALT4_sai1_MCLK" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO04 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO4" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO04 of instance: GPIO5" name="ALT5_GPIO5_IO4" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG09 of instance: SRC" name="ALT6_src_BT_CFG9" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_DATA01 of instance: ENET_QOS" name="ALT8_ENET_QOS_TX_DATA1" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO11_IO04 of instance: GPIO11" name="ALT10_gpio11_IO4" start="0xA" />
@@ -52666,10 +52671,10 @@
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_DISP_B2_04 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_DISP_B2_04" reset_mask="0xFFFFFFFF" reset_value="0x5" size="4" start="+0x224">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: VIDEO_MUX_LCDIF_DATA12 of instance: VIDEO_MUX" name="ALT0_video_mux_LCDIF_DATA12" start="0" />
-        <Enum description="Select mux mode: ALT2 mux port: PIT1_TRIGGER1 of instance: PIT1" name="ALT2_pit1_TRIGGER1" start="0x2" />
+        <Enum description="Select mux mode: ALT2 mux port: PIT1_TRIGGER01 of instance: PIT1" name="ALT2_pit1_TRIGGER01" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: ARM_TRACE02 of instance: ARM" name="ALT3_ARM_TRACE2" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: SAI1_RX_SYNC of instance: SAI1" name="ALT4_sai1_RX_SYNC" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO05 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO5" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO05 of instance: GPIO5" name="ALT5_GPIO5_IO5" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG10 of instance: SRC" name="ALT6_src_BT_CFG10" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_EN of instance: ENET_QOS" name="ALT8_enet_qos_TX_EN" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO11_IO05 of instance: GPIO11" name="ALT10_gpio11_IO5" start="0xA" />
@@ -52684,7 +52689,7 @@
         <Enum description="Select mux mode: ALT0 mux port: VIDEO_MUX_LCDIF_DATA13 of instance: VIDEO_MUX" name="ALT0_video_mux_LCDIF_DATA13" start="0" />
         <Enum description="Select mux mode: ALT3 mux port: ARM_TRACE03 of instance: ARM" name="ALT3_ARM_TRACE3" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: SAI1_RX_BCLK of instance: SAI1" name="ALT4_sai1_RX_BCLK" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO06 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO6" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO06 of instance: GPIO5" name="ALT5_GPIO5_IO6" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: SRC_BT_CFG11 of instance: SRC" name="ALT6_src_BT_CFG11" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_TX_CLK of instance: ENET_QOS" name="ALT8_CCM_enet_qos_clock_generate_TX_CLK" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO11_IO06 of instance: GPIO11" name="ALT10_gpio11_IO6" start="0xA" />
@@ -52700,7 +52705,7 @@
         <Enum description="Select mux mode: ALT2 mux port: LPUART7_TXD of instance: LPUART7" name="ALT2_lpuart7_TX" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: ARM_TRACE_CLK of instance: ARM" name="ALT3_ARM_TRACE_CLK" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: SAI1_RX_DATA00 of instance: SAI1" name="ALT4_sai1_RX_DATA0" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO07 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO7" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO07 of instance: GPIO5" name="ALT5_GPIO5_IO7" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_DATA00 of instance: ENET_QOS" name="ALT8_ENET_QOS_RX_DATA0" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO11_IO07 of instance: GPIO11" name="ALT10_gpio11_IO7" start="0xA" />
       </BitField>
@@ -52715,7 +52720,7 @@
         <Enum description="Select mux mode: ALT2 mux port: LPUART7_RXD of instance: LPUART7" name="ALT2_lpuart7_RX" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: ARM_TRACE_SWO of instance: ARM" name="ALT3_ARM_TRACE_SWO" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: SAI1_TX_DATA00 of instance: SAI1" name="ALT4_sai1_TX_DATA0" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO08 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO8" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO08 of instance: GPIO5" name="ALT5_GPIO5_IO8" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_DATA01 of instance: ENET_QOS" name="ALT8_ENET_QOS_RX_DATA1" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO11_IO08 of instance: GPIO11" name="ALT10_gpio11_IO8" start="0xA" />
       </BitField>
@@ -52730,7 +52735,7 @@
         <Enum description="Select mux mode: ALT2 mux port: LPUART8_TXD of instance: LPUART8" name="ALT2_lpuart8_TX" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: ARM_CM7_EVENTO of instance: CM7" name="ALT3_cm7_imxrt_TXEV" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: SAI1_TX_BCLK of instance: SAI1" name="ALT4_sai1_TX_BCLK" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO09 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO9" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO09 of instance: GPIO5" name="ALT5_GPIO5_IO9" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_EN of instance: ENET_QOS" name="ALT8_enet_qos_RX_EN" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPUART1_TXD of instance: LPUART1" name="ALT9_lpuart1_TX" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO11_IO09 of instance: GPIO11" name="ALT10_gpio11_IO9" start="0xA" />
@@ -52746,7 +52751,7 @@
         <Enum description="Select mux mode: ALT2 mux port: LPUART8_RXD of instance: LPUART8" name="ALT2_lpuart8_RX" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: ARM_CM7_EVENTI of instance: CM7" name="ALT3_cm7_imxrt_RXEV" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: SAI1_TX_SYNC of instance: SAI1" name="ALT4_sai1_TX_SYNC" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO10 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO10" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO10 of instance: GPIO5" name="ALT5_GPIO5_IO10" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_ER of instance: ENET_QOS" name="ALT8_enet_qos_RX_ER" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPUART1_RXD of instance: LPUART1" name="ALT9_lpuart1_RX" start="0x9" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO11_IO10 of instance: GPIO11" name="ALT10_gpio11_IO10" start="0xA" />
@@ -52762,7 +52767,7 @@
         <Enum description="Select mux mode: ALT2 mux port: LPUART2_TXD of instance: LPUART2" name="ALT2_lpuart2_TX" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: WDOG2_RESET_B_DEB of instance: WDOG2" name="ALT3_WDOG2_RESET_B_DEB" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT38 of instance: XBAR1" name="ALT4_XBAR1_INOUT38" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO11 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO11" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO11 of instance: GPIO5" name="ALT5_GPIO5_IO11" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPI2C3_SCL of instance: LPI2C3" name="ALT6_lpi2c3_SCL" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_RX_ER of instance: ENET_QOS" name="ALT8_enet_qos_RX_ER" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: SPDIF_IN of instance: SPDIF" name="ALT9_spdif_IN" start="0x9" />
@@ -52779,7 +52784,7 @@
         <Enum description="Select mux mode: ALT2 mux port: LPUART2_RXD of instance: LPUART2" name="ALT2_lpuart2_RX" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: WDOG1_RESET_B_DEB of instance: WDOG1" name="ALT3_WDOG1_RESET_B_DEB" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT39 of instance: XBAR1" name="ALT4_XBAR1_INOUT39" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO12 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO12" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO12 of instance: GPIO5" name="ALT5_GPIO5_IO12" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPI2C3_SDA of instance: LPI2C3" name="ALT6_lpi2c3_SDA" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_CRS of instance: ENET_QOS" name="ALT8_enet_qos_CRS" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: SPDIF_OUT of instance: SPDIF" name="ALT9_spdif_OUT" start="0x9" />
@@ -52796,7 +52801,7 @@
         <Enum description="Select mux mode: ALT2 mux port: FLEXCAN1_TX of instance: FLEXCAN1" name="ALT2_can1_TX" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART2_CTS_B of instance: LPUART2" name="ALT3_lpuart2_CTS_B" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: XBAR1_INOUT40 of instance: XBAR1" name="ALT4_XBAR1_INOUT40" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO13 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO13" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO13 of instance: GPIO5" name="ALT5_GPIO5_IO13" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPI2C4_SCL of instance: LPI2C4" name="ALT6_lpi2c4_SCL" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_COL of instance: ENET_QOS" name="ALT8_enet_qos_COL" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI4_SCK of instance: LPSPI4" name="ALT9_lpspi4_SCK" start="0x9" />
@@ -52812,7 +52817,7 @@
         <Enum description="Select mux mode: ALT0 mux port: VIDEO_MUX_LCDIF_DATA21 of instance: VIDEO_MUX" name="ALT0_video_mux_LCDIF_DATA21" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: FLEXCAN1_RX of instance: FLEXCAN1" name="ALT2_can1_RX" start="0x2" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART2_RTS_B of instance: LPUART2" name="ALT3_lpuart2_RTS_B" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO14 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO14" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO14 of instance: GPIO5" name="ALT5_GPIO5_IO14" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPI2C4_SDA of instance: LPI2C4" name="ALT6_lpi2c4_SDA" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_1588_EVENT0_OUT of instance: ENET_QOS" name="ALT8_enet_qos_1588_EVENT0_OUT" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI4_SIN of instance: LPSPI4" name="ALT9_lpspi4_SDI" start="0x9" />
@@ -52827,9 +52832,9 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: VIDEO_MUX_LCDIF_DATA22 of instance: VIDEO_MUX" name="ALT0_video_mux_LCDIF_DATA22" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: WDOG2_B of instance: WDOG2" name="ALT2_WDOG2_B" start="0x2" />
-        <Enum description="Select mux mode: ALT3 mux port: VIDEO_MUX_EXT_DCIC1 of instance: VIDEO_MUX" name="ALT3_video_mux_EXT_DCIC1" start="0x3" />
+        <Enum description="Select mux mode: ALT3 mux port: MIPI_DSI_DCIC of instance: VIDEO_MUX" name="ALT3_MIPI_DSI_DCIC" start="0x3" />
         <Enum description="Select mux mode: ALT4 mux port: ENET_1G_REF_CLK of instance: ENET_1G" name="ALT4_enet_1g_REF_CLK" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO15 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO15" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO15 of instance: GPIO5" name="ALT5_GPIO5_IO15" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: FLEXCAN1_TX of instance: FLEXCAN1" name="ALT6_can1_TX" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_1588_EVENT0_IN of instance: ENET_QOS" name="ALT8_enet_qos_1588_EVENT0_IN" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI4_SOUT of instance: LPSPI4" name="ALT9_lpspi4_SDO" start="0x9" />
@@ -52844,9 +52849,9 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: VIDEO_MUX_LCDIF_DATA23 of instance: VIDEO_MUX" name="ALT0_video_mux_LCDIF_DATA23" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: WDOG1_B of instance: WDOG1" name="ALT2_WDOG1_B" start="0x2" />
-        <Enum description="Select mux mode: ALT3 mux port: VIDEO_MUX_EXT_DCIC2 of instance: VIDEO_MUX" name="ALT3_video_mux_EXT_DCIC2" start="0x3" />
-        <Enum description="Select mux mode: ALT4 mux port: PIT1_TRIGGER0 of instance: PIT1" name="ALT4_pit1_TRIGGER0" start="0x4" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX5_IO16 of instance: GPIO_MUX5" name="ALT5_gpio_mux5_IO16" start="0x5" />
+        <Enum description="Select mux mode: ALT3 mux port: PCSI_DCIC of instance: VIDEO_MUX" name="ALT3_PCSI_DCIC" start="0x3" />
+        <Enum description="Select mux mode: ALT4 mux port: PIT1_TRIGGER00 of instance: PIT1" name="ALT4_pit1_TRIGGER00" start="0x4" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO5_IO16 of instance: GPIO5" name="ALT5_GPIO5_IO16" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: FLEXCAN1_RX of instance: FLEXCAN1" name="ALT6_can1_RX" start="0x6" />
         <Enum description="Select mux mode: ALT8 mux port: ENET_QOS_1588_EVENT0_AUX_IN of instance: ENET_QOS" name="ALT8_enet_qos_1588_EVENT0_AUX_IN" start="0x8" />
         <Enum description="Select mux mode: ALT9 mux port: LPSPI4_PCS0 of instance: LPSPI4" name="ALT9_lpspi4_PCS0" start="0x9" />
@@ -108281,324 +108286,6 @@
       <BitField description="Selected CLUT Number" name="SEL_CLUT_NUM" size="3" start="4" />
     </Register>
   </RegisterGroup>
-  <RegisterGroup description="DSI HOST" name="DSI_HOST" start="0x4080C000">
-    <Register access="Read/Write" description="Configure Number of Lanes" name="CFG_NUM_LANES" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x0">
-      <BitField description="Number of active lanes." name="NUM_LANES" size="2" start="0">
-        <Enum description="1 lane" name="ONE_LANE" start="0" />
-        <Enum description="2 lanes" name="TWO_LANES" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Configure Noncontinuous Clock" name="CFG_NONCONTINUOUS_CLK" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x4">
-      <BitField description="Clock Mode" name="CLK_MODE" size="1" start="0">
-        <Enum description="Continuous high speed clock" name="CONTINUOUS" start="0" />
-        <Enum description="Non-Continuous high speed clock" name="NON_CONTINUOUS" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Configure TCLK-PRE DPHY" name="CFG_T_PRE" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x8">
-      <BitField description="Number of Periods" name="NUM_PERIODS" size="8" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Configure TCLK Wait" name="CFG_T_POST" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xC">
-      <BitField description="Number of Periods" name="NUM_PERIODS" size="8" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Configure Transmit Gap" name="CFG_TX_GAP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x10">
-      <BitField description="Number of Periods" name="NUM_PERIODS" size="8" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Configure Auto Insert EoTp" name="CFG_AUTOINSERT_EOTP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x14">
-      <BitField description="Auto Insert" name="AUTOINSERT" size="1" start="0">
-        <Enum description="EoTp is not automatically inserted" name="NOT_AUTO" start="0" />
-        <Enum description="EoTp is automatically inserted" name="AUTO" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Configure Extra Packets after EOTP" name="CFG_EXTRA_CMDS_AFTER_EOTP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x18">
-      <BitField description="Extra EOTP" name="EXTRA_EOTP" size="8" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Configure HTX Timeout Count" name="CFG_HTX_TO_COUNT" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x1C">
-      <BitField description="Count" name="COUNT" size="24" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Configure Low-Power Receive Timeout Count" name="CFG_LRX_H_TO_COUNT" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x20">
-      <BitField description="Count" name="COUNT" size="24" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Configure BTA_H Timeout Count" name="CFG_BTA_H_TO_COUNT" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x24">
-      <BitField description="Count" name="COUNT" size="24" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Configure Twakeup" name="CFG_TWAKEUP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x28">
-      <BitField description="Number of Periods" name="NUM_PERIODS" size="19" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="Configure Status Out" name="CFG_STATUS_OUT" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x2C">
-      <BitField description="Status" name="STATUS" size="32" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="Receive Error Status" name="RX_ERROR_STATUS" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x30">
-      <BitField description="Status" name="STATUS" size="11" start="0" />
-    </Register>
-  </RegisterGroup>
-  <RegisterGroup description="DSI Host DPI Interface" name="DSI_HOST_DPI_INTFC" start="0x4080C200">
-    <Register access="Read/Write" description="Pixel Payload Size" name="PIXEL_PAYLOAD_SIZE" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x0">
-      <BitField description="Payload Size (in pixels)." name="PAYLOAD_SIZE" size="16" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Pixel FIFO Send Level" name="PIXEL_FIFO_SEND_LEVEL" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x4">
-      <BitField description="FIFO Send Level" name="FIFO_SEND_LEVEL" size="16" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Interface Color Coding" name="INTERFACE_COLOR_CODING" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x8">
-      <BitField description="RGB Bit Configuration." name="RGB_CONFIG" size="3" start="0">
-        <Enum description="16-bit Configuration 1" name="CFG1_16b" start="0" />
-        <Enum description="16-bit Configuration 2" name="CFG2_16b" start="0x1" />
-        <Enum description="16-bit Configuration 3" name="CFG3_16b" start="0x2" />
-        <Enum description="18-bit Configuration 1" name="CFG1_18b" start="0x3" />
-        <Enum description="18-bit Configuration 2" name="CFG2_18b" start="0x4" />
-        <Enum description="24-bit" name="CFG_24b" start="0x5" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Pixel Format" name="PIXEL_FORMAT" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xC">
-      <BitField description="Pixel Format" name="PIXEL_FORMAT" size="2" start="0">
-        <Enum description="16 bit" name="PKT_16b" start="0" />
-        <Enum description="18 bit" name="PKT_18b" start="0x1" />
-        <Enum description="18 bit loosely packed" name="PKT_18b_LOOSELY" start="0x2" />
-        <Enum description="24 bit" name="PKT_24b" start="0x3" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Vertical Sync Polarity" name="VSYNC_POLARITY" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x10">
-      <BitField description="VSYNC Polarity" name="VSYNC_POLARITY" size="1" start="0">
-        <Enum description="Active low" name="ACTIVE_LOW" start="0" />
-        <Enum description="Active high" name="ACTIVE_HIGH" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Horizontal Polarity" name="HSYNC_POLARITY" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x14">
-      <BitField description="HSYNC Polarity" name="HSYNC_POLARITY" size="1" start="0">
-        <Enum description="Active low" name="ACTIVE_LOW" start="0" />
-        <Enum description="Active high" name="ACTIVE_HIGH" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Video Mode" name="VIDEO_MODE" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x18">
-      <BitField description="Video Mode" name="VIDEO_MODE" size="2" start="0">
-        <Enum description="Non-Burst mode with Sync Pulses" name="NON_BURST_W_SYNC_PULSES" start="0" />
-        <Enum description="Non-Burst mode with Sync Events" name="NON_BURST_W_SYNC_EVENTS" start="0x1" />
-        <Enum description="Burst mode" name="BURST" start="0x2" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Horizontal Front Porch" name="HFP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x1C">
-      <BitField description="Payload Size" name="PAYLOAD_SIZE" size="16" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Vertical Front Porch" name="HBP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x20">
-      <BitField description="Payload Size" name="PAYLOAD_SIZE" size="16" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Horizontal SYNC Blanking Packet Size" name="HSA" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x24">
-      <BitField description="Payload Size" name="PAYLOAD_SIZE" size="16" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Enable Multiple Packets" name="ENABLE_MULT_PKTS" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x28">
-      <BitField description="Enable Multiple Packets" name="ENABLE_MULT_PKTS" size="1" start="0">
-        <Enum description="Video Line is sent in a single packet" name="DISABLE" start="0" />
-        <Enum description="Video Line is sent in two packets" name="ENABLE" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Vertical Back Porch" name="VBP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x2C">
-      <BitField description="Number of Lines" name="NUM_LINES" size="8" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Vertical Front Porch" name="VFP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x30">
-      <BitField description="Number of lines" name="NUM_LINES" size="8" start="0" />
-    </Register>
-    <Register access="Read/Write" description="BLLP Mode" name="BLLP_MODE" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x34">
-      <BitField description="Low Power mode when possible." name="LP" size="1" start="0">
-        <Enum description="Blanking packets are sent during BLLP periods" name="DISABLE" start="0" />
-        <Enum description="LP mode is used for BLLP periods" name="ENABLE" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Use Null Packet BLLP" name="USE_NULL_PKT_BLLP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x38">
-      <BitField description="Null" name="NULL" size="1" start="0">
-        <Enum description="Blanking packet used in bllp region 1" name="DISABLE" start="0" />
-        <Enum description="Null packet used in bllp region" name="ENABLE" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Vertical Active" name="VACTIVE" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x3C">
-      <BitField description="Number of lines" name="NUM_LINES" size="14" start="0" />
-    </Register>
-  </RegisterGroup>
-  <RegisterGroup description="DSI HOST APB PKT Interface" name="DSI_HOST_APB_PKT_IF" start="0x4080C280">
-    <Register access="Read/Write" description="Transmit Payload Data Write" name="TX_PAYLOAD" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x0">
-      <BitField description="Payload" name="PAYLOAD" size="32" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Packet Control" name="PKT_CONTROL" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x4">
-      <BitField description="Control" name="CTRL" size="27" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Send Packet" name="SEND_PACKET" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x8">
-      <BitField description="Transmit send packet" name="TX_SEND" size="1" start="0">
-        <Enum description="Packet not sent" name="DISABLE" start="0" />
-        <Enum description="Packet is sent" name="ENABLE" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="ReadOnly" description="Packet Status" name="PKT_STATUS" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xC">
-      <BitField description="Status" name="STATUS" size="9" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="Packet FIFO Write Level" name="PKT_FIFO_WR_LEVEL" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x10">
-      <BitField description="Write level" name="WR" size="16" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="Packet FIFO Read Level" name="PKT_FIFO_RD_LEVEL" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x14">
-      <BitField description="Read level" name="RD" size="16" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="Packet Receive Payload" name="PKT_RX_PAYLOAD" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x18">
-      <BitField description="Payload" name="PAYLOAD" size="32" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="Packet Receive Packet Header" name="PKT_RX_PKT_HEADER" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x1C">
-      <BitField description="Header" name="HEADER" size="24" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="Interrupt Status" name="IRQ_STATUS" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x20">
-      <BitField description="Status" name="STATUS" size="32" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="Interrupt Status 2" name="IRQ_STATUS2" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x24">
-      <BitField description="Status 2" name="STATUS2" size="3" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Interrupt Mask" name="IRQ_MASK" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x28">
-      <BitField description="IRQ Mask" name="MASK" size="32" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Interrupt Mask 2" name="IRQ_MASK2" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x2C">
-      <BitField description="IRQ Mask 2" name="MASK2" size="3" start="0" />
-    </Register>
-  </RegisterGroup>
-  <RegisterGroup description="DSI HOST DPHY INTFC" name="DSI_HOST_DPHY_INTFC" start="0x4080C300">
-    <Register access="Read/Write" description="Powerdown Transmit" name="PD_TX" reset_mask="0xFFFFFFFF" reset_value="0x1" size="4" start="+0x0">
-      <BitField description="Power Down Transmit" name="PD_TX" size="1" start="0">
-        <Enum description="Power Up" name="DISABLE" start="0" />
-        <Enum description="Power Down" name="ENABLE" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="M Program High Speed Prepare" name="M_PRG_HS_PREPARE" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x4">
-      <BitField description="DPHY m_PRG_HS_PREPARE input" name="M_PRG_HS_PREPARE" size="2" start="0" />
-    </Register>
-    <Register access="Read/Write" description="MC Program High Speed Prepare" name="MC_PRG_HS_PREPARE" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x8">
-      <BitField description="DPHY mc_PRG_HS_PREPARE input" name="MC_PRG_HS_PREPARE" size="1" start="0" />
-    </Register>
-    <Register access="Read/Write" description="M Program High Speed Zero" name="M_PRG_HS_ZERO" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xC">
-      <BitField description="DPHY m_PRG_HS_ZERO input" name="M_PRG_HS_ZERO" size="5" start="0" />
-    </Register>
-    <Register access="Read/Write" description="MC Program High Speed Zero" name="MC_PRG_HS_ZERO" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x10">
-      <BitField description="DPHY mc_PRG_HS_ZERO input" name="MC_PRG_HS_ZERO" size="6" start="0" />
-    </Register>
-    <Register access="Read/Write" description="M Program High Speed Trail" name="M_PRG_HS_TRAIL" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x14">
-      <BitField description="DPHY m_PRG_HS_TRAIL input" name="M_PRG_HS_TRAIL" size="4" start="0" />
-    </Register>
-    <Register access="Read/Write" description="MC Program High Speed Trail" name="MC_PRG_HS_TRAIL" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x18">
-      <BitField description="DPHY mc_PRG_HS_TRAIL input" name="MC_PRG_HS_TRAIL" size="4" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Powerdown PLL" name="PD_PLL" reset_mask="0xFFFFFFFF" reset_value="0x1" size="4" start="+0x1C">
-      <BitField description="Powerdown signal" name="PD_PLL" size="1" start="0">
-        <Enum description="Power up PLL" name="DISABLE" start="0" />
-        <Enum description="Power down PLL" name="ENABLE" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Test" name="TST" reset_mask="0xFFFFFFFF" reset_value="0x25" size="4" start="+0x20">
-      <BitField description="Test" name="TST" size="6" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Control N Divider" name="CN" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x24">
-      <BitField description="Control N Divider" name="CN" size="5" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Control M Divider" name="CM" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x28">
-      <BitField description="Control M divider" name="CM" size="8" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Control Divider" name="CO" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x2C">
-      <BitField description="Control O divider" name="CO" size="2" start="0">
-        <Enum description="Divide by 1" name="DIVIDE_BY_1" start="0" />
-        <Enum description="Divide by 2" name="DIVIDE_BY_2" start="0x1" />
-        <Enum description="Divide by 4" name="DIVIDE_BY_4" start="0x2" />
-        <Enum description="Divide by 8" name="DIVIDE_BY_8" start="0x3" />
-      </BitField>
-    </Register>
-    <Register access="ReadOnly" description="Lock" name="LOCK" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x30">
-      <BitField description="Lock Detect Output" name="LOCK" size="1" start="0">
-        <Enum description="PLL not locked" name="NOT_LOCKED" start="0" />
-        <Enum description="PLL has achieved frequency lock" name="LOCKED" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Lock BYP" name="LOCK_BYP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x34">
-      <BitField description="DPHY LOCK_BYP input" name="LOCK_BYP" size="1" start="0">
-        <Enum description="PLL LOCK signal will gate TxByteClkHS clock" name="GATE" start="0" />
-        <Enum description="PLL LOCK signal will not gate TxByteClkHS clock, CIL based counter will be used to gate the TxByteClkHS" name="NOGATE" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="TX_RCAL" name="TX_RCAL" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x38">
-      <BitField description="TX_RCAL" name="TX_RCAL" size="2" start="0">
-        <Enum description="20% higher than mid-range. Highest impedance setting" name="HIGHER_BY_20_PERCENT" start="0" />
-        <Enum description="Mid-range impedance setting (default)" name="DEFAULT" start="0x1" />
-        <Enum description="15% lower than mid-range" name="LOWER_BY_15_PERCENT" start="0x2" />
-        <Enum description="25% lower than mid-range. Lowest impedance setting" name="LOWER_BY_25_PERCENT" start="0x3" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="AUTO_PD_EN" name="AUTO_PD_EN" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x3C">
-      <BitField description="DPHY AUTO_PD_EN input" name="AUTO_PD_EN" size="1" start="0">
-        <Enum description="Inactive lanes are powered up and driving LP11" name="PWR_UP" start="0" />
-        <Enum description="inactive lanes are powered down" name="PWR_DWN" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="RXLPRP" name="RXLPRP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x40">
-      <BitField description="DPHY RXLPRP input" name="RXLPRP" size="2" start="0" />
-    </Register>
-    <Register access="Read/Write" description="RXCDRP" name="RXCDRP" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x44">
-      <BitField description="DPHY RXCDRP input" name="RXCDRP" size="2" start="0">
-        <Enum description="344mV" name="VOLTAGE_344_mV" start="0" />
-        <Enum description="325mV (Default)" name="DEFAULT_VOLTAGE_325_mV" start="0x1" />
-        <Enum description="307mV" name="VOLTAGE_307_mV" start="0x2" />
-      </BitField>
-    </Register>
-  </RegisterGroup>
-  <RegisterGroup description="no description available" name="MIPI_CSI2RX" start="0x40810000">
-    <Register access="Read/Write" description="Lane Configuration Register" name="CFG_NUM_LANES" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x100">
-      <BitField description="This field is used to set the number of active lanes for receiving data." name="CFG_NUM_LANES" size="2" start="0">
-        <Enum description="1 Lane" name="ONE_LANE" start="0" />
-        <Enum description="2 Lane" name="TWO_LANE" start="0x1" />
-      </BitField>
-    </Register>
-    <Register access="Read/Write" description="Disable Data Lane Register" name="CFG_DISABLE_DATA_LANES" reset_mask="0xFFFFFFFF" reset_value="0xF" size="4" start="+0x104">
-      <BitField description="Used to disable data lanes." name="CFG_DISABLE_DATA_LANES" size="4" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="ECC and CRC Error Status Register" name="BIT_ERR" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x108">
-      <BitField description="This field shows the error status of ECC and CRC" name="BIT_ERR" size="10" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="IRQ Status Register" name="IRQ_STATUS" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x10C">
-      <BitField description="This field shows the IRQ status" name="IRQ_STATUS" size="9" start="0" />
-    </Register>
-    <Register access="Read/Write" description="IRQ Mask Setting Register" name="IRQ_MASK" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x110">
-      <BitField description="This field shows the IRQ Mask setting" name="IRQ_MASK" size="9" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="Ultra Low Power State (ULPS) Status Register" name="ULPS_STATUS" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x114">
-      <BitField description="This field shows the status of Rx D-PHY ULPS state" name="STATUS" size="10" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="ERRSotHS Status Register" name="PPI_ERRSOT_HS" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x118">
-      <BitField description="This field indicates PPI ErrSotHS captured status from D-PHY" name="STATUS" size="4" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="ErrSotSync HS Status Register" name="PPI_ERRSOTSYNC_HS" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x11C">
-      <BitField description="This field indicates PPI ErrSotSync_HS captured status from D-PHY" name="STATUS" size="4" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="ErrEsc Status Register" name="PPI_ERRESC" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x120">
-      <BitField description="This field indicates PPI ErrEsc captured status from D-PHY" name="STATUS" size="4" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="ErrSyncEsc Status Register" name="PPI_ERRSYNCESC" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x124">
-      <BitField description="This field indicates PPI ErrSyncEsc captured status from D-PHY" name="STATUS" size="4" start="0" />
-    </Register>
-    <Register access="ReadOnly" description="ErrControl Status Register" name="PPI_ERRCONTROL" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x128">
-      <BitField description="This field indicates PPI ErrControl captured status from D-PHY" name="STATUS" size="4" start="0" />
-    </Register>
-    <Register access="Read/Write" description="Disable Payload 0 Register" name="CFG_DISABLE_PAYLOAD_0" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x12C">
-      <BitField description="Null" name="DIS_PAYLOAD_NULL" size="1" start="0" />
-      <BitField description="Blank" name="DIS_PAYLOAD_BLANK" size="1" start="1" />
-      <BitField description="Embedded" name="DIS_PAYLOAD_EMBEDDED" size="1" start="2" />
-      <BitField description="Legacy YUV 420 8 bit" name="DIS_PAYLOAD_YUV420" size="1" start="10" />
-      <BitField description="YUV422 8 bit" name="DIS_PAYLOAD_YUV422_8BIT" size="1" start="14" />
-      <BitField description="RGB444" name="DIS_PAYLOAD_RGB444" size="1" start="16" />
-      <BitField description="RGB555" name="DIS_PAYLOAD_RGB555" size="1" start="17" />
-      <BitField description="RGB565" name="DIS_PAYLOAD_RGB565" size="1" start="18" />
-      <BitField description="RGB666" name="DIS_PAYLOAD_RGB666" size="1" start="19" />
-      <BitField description="RGB888" name="DIS_PAYLOAD_RGB888" size="1" start="20" />
-    </Register>
-    <Register access="Read/Write" description="Disable Payload 1 Register" name="CFG_DISABLE_PAYLOAD_1" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x130">
-      <BitField description="User defined type 0x31" name="DIS_PAYLOAD_UDEF_30" size="1" start="0" />
-      <BitField description="User defined type 0x32" name="DIS_PAYLOAD_UDEF_31" size="1" start="1" />
-      <BitField description="User defined type 0x33" name="DIS_PAYLOAD_UDEF_32" size="1" start="2" />
-      <BitField description="User defined type 0x34" name="DIS_PAYLOAD_UDEF_33" size="1" start="3" />
-      <BitField description="User defined type 0x35" name="DIS_PAYLOAD_UDEF_34" size="1" start="4" />
-      <BitField description="User defined type 0x35" name="DIS_PAYLOAD_UDEF_35" size="1" start="5" />
-      <BitField description="User defined type 0x36" name="DIS_PAYLOAD_UDEF_36" size="1" start="6" />
-      <BitField description="User defined type 0x37" name="DIS_PAYLOAD_UDEF_37" size="1" start="7" />
-      <BitField description="Unsupported Data Types" name="DIS_PAYLOAD_UNSUPPORTED" size="1" start="16" />
-    </Register>
-  </RegisterGroup>
   <RegisterGroup description="VIDEO_MUX" name="VIDEO_MUX" start="0x40818000">
     <Register access="Read/Write" description="Video mux Control Register" name="VID_MUX_CTRL" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x0">
       <BitField description="CSI sensor data input mux selector" name="CSI_SEL" size="1" start="0">
@@ -111422,9 +111109,9 @@
   <RegisterGroup description="IOMUXC LPSR" name="IOMUXC_LPSR" start="0x40C08000">
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_LPSR_00 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_LPSR_00" reset_mask="0xFFFFFFFF" reset_value="0xA" size="4" start="+0x0">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
-        <Enum description="Select mux mode: ALT1 mux port: MIC_CLK of instance: MIC" name="ALT1_mic_CLK" start="0x1" />
+        <Enum description="Select mux mode: ALT1 mux port: PDM_CLK of instance: PDM" name="ALT1_PDM_CLK" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: MQS_RIGHT of instance: MQS" name="ALT2_mqs_RIGHT" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO00 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO0" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO00 of instance: GPIO6" name="ALT5_GPIO6_IO0" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPUART12_TXD of instance: LPUART12" name="ALT6_lpuart12_TX" start="0x6" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO00 of instance: GPIO12" name="ALT10_gpio12_IO0" start="0xA" />
       </BitField>
@@ -111435,9 +111122,9 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_LPSR_01 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_LPSR_01" reset_mask="0xFFFFFFFF" reset_value="0xA" size="4" start="+0x4">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
-        <Enum description="Select mux mode: ALT1 mux port: MIC_BITSTREAM0 of instance: MIC" name="ALT1_mic_BITSTREAM0" start="0x1" />
+        <Enum description="Select mux mode: ALT1 mux port: PDM_DATA0 of instance: PDM" name="ALT1_PDM_DATA0" start="0x1" />
         <Enum description="Select mux mode: ALT2 mux port: MQS_LEFT of instance: MQS" name="ALT2_mqs_LEFT" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO01 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO1" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO01 of instance: GPIO6" name="ALT5_GPIO6_IO1" start="0x5" />
         <Enum description="Select mux mode: ALT6 mux port: LPUART12_RXD of instance: LPUART12" name="ALT6_lpuart12_RX" start="0x6" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO01 of instance: GPIO12" name="ALT10_gpio12_IO1" start="0xA" />
       </BitField>
@@ -111451,7 +111138,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SRC_BOOT_MODE00 of instance: SRC" name="ALT0_src_BOOT_MODE0" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: LPSPI5_SCK of instance: LPSPI5" name="ALT1_lpspi5_SCK" start="0x1" />
         <Enum description="Select mux mode: ALT3 mux port: MQS_RIGHT of instance: MQS" name="ALT3_mqs_RIGHT" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO02 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO2" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO02 of instance: GPIO6" name="ALT5_GPIO6_IO2" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO02 of instance: GPIO12" name="ALT10_gpio12_IO2" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -111464,7 +111151,7 @@
         <Enum description="Select mux mode: ALT0 mux port: SRC_BOOT_MODE01 of instance: SRC" name="ALT0_src_BOOT_MODE1" start="0" />
         <Enum description="Select mux mode: ALT1 mux port: LPSPI5_PCS0 of instance: LPSPI5" name="ALT1_lpspi5_PCS0" start="0x1" />
         <Enum description="Select mux mode: ALT3 mux port: MQS_LEFT of instance: MQS" name="ALT3_mqs_LEFT" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO03 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO3" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO03 of instance: GPIO6" name="ALT5_GPIO6_IO3" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO03 of instance: GPIO12" name="ALT10_gpio12_IO3" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -111476,7 +111163,7 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT1 mux port: LPSPI5_SOUT of instance: LPSPI5" name="ALT1_lpspi5_SDO" start="0x1" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART12_RTS_B of instance: LPUART12" name="ALT3_lpuart12_RTS_B" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO04 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO4" start="0x5" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO04 of instance: GPIO6" name="ALT5_GPIO6_IO4" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO04 of instance: GPIO12" name="ALT10_gpio12_IO4" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -111488,8 +111175,8 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT1 mux port: LPSPI5_SIN of instance: LPSPI5" name="ALT1_lpspi5_SDI" start="0x1" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART12_CTS_B of instance: LPUART12" name="ALT3_lpuart12_CTS_B" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO05 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO5" start="0x5" />
-        <Enum description="Select mux mode: ALT7 mux port: NMI_GLUE_NMI of instance: nmi_glue" name="ALT7_nmi_glue_NMI" start="0x7" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO05 of instance: GPIO6" name="ALT5_GPIO6_IO5" start="0x5" />
+        <Enum description="Select mux mode: ALT7 mux port: NMI of instance: nmi_glue" name="ALT7_NMI" start="0x7" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO05 of instance: GPIO12" name="ALT10_gpio12_IO5" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -111501,8 +111188,8 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: LPI2C6_SDA of instance: LPI2C6" name="ALT0_lpi2c6_SDA" start="0" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART12_TXD of instance: LPUART12" name="ALT3_lpuart12_TX" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO06 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO6" start="0x5" />
-        <Enum description="Select mux mode: ALT7 mux port: PIT2_TRIGGER3 of instance: PIT2" name="ALT7_pit2_TRIGGER3" start="0x7" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO06 of instance: GPIO6" name="ALT5_GPIO6_IO6" start="0x5" />
+        <Enum description="Select mux mode: ALT7 mux port: PIT2_TRIGGER03 of instance: PIT2" name="ALT7_pit2_TRIGGER03" start="0x7" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI5_PCS1 of instance: LPSPI5" name="ALT8_lpspi5_PCS1" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO06 of instance: GPIO12" name="ALT10_gpio12_IO6" start="0xA" />
       </BitField>
@@ -111515,8 +111202,8 @@
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
         <Enum description="Select mux mode: ALT0 mux port: LPI2C6_SCL of instance: LPI2C6" name="ALT0_lpi2c6_SCL" start="0" />
         <Enum description="Select mux mode: ALT3 mux port: LPUART12_RXD of instance: LPUART12" name="ALT3_lpuart12_RX" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO07 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO7" start="0x5" />
-        <Enum description="Select mux mode: ALT7 mux port: PIT2_TRIGGER2 of instance: PIT2" name="ALT7_pit2_TRIGGER2" start="0x7" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO07 of instance: GPIO6" name="ALT5_GPIO6_IO7" start="0x5" />
+        <Enum description="Select mux mode: ALT7 mux port: PIT2_TRIGGER02 of instance: PIT2" name="ALT7_pit2_TRIGGER02" start="0x7" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI5_PCS2 of instance: LPSPI5" name="ALT8_lpspi5_PCS2" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO07 of instance: GPIO12" name="ALT10_gpio12_IO7" start="0xA" />
       </BitField>
@@ -111527,9 +111214,9 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_LPSR_08 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_LPSR_08" reset_mask="0xFFFFFFFF" reset_value="0xA" size="4" start="+0x20">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
-        <Enum description="Select mux mode: ALT3 mux port: MIC_CLK of instance: MIC" name="ALT3_mic_CLK" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO08 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO8" start="0x5" />
-        <Enum description="Select mux mode: ALT7 mux port: PIT2_TRIGGER1 of instance: PIT2" name="ALT7_pit2_TRIGGER1" start="0x7" />
+        <Enum description="Select mux mode: ALT3 mux port: PDM_CLK of instance: PDM" name="ALT3_PDM_CLK" start="0x3" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO08 of instance: GPIO6" name="ALT5_GPIO6_IO8" start="0x5" />
+        <Enum description="Select mux mode: ALT7 mux port: PIT2_TRIGGER01 of instance: PIT2" name="ALT7_pit2_TRIGGER01" start="0x7" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI5_PCS3 of instance: LPSPI5" name="ALT8_lpspi5_PCS3" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO08 of instance: GPIO12" name="ALT10_gpio12_IO8" start="0xA" />
       </BitField>
@@ -111540,9 +111227,9 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_LPSR_09 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_LPSR_09" reset_mask="0xFFFFFFFF" reset_value="0xA" size="4" start="+0x24">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
-        <Enum description="Select mux mode: ALT2 mux port: PIT2_TRIGGER0 of instance: PIT2" name="ALT2_pit2_TRIGGER0" start="0x2" />
-        <Enum description="Select mux mode: ALT3 mux port: MIC_BITSTREAM0 of instance: MIC" name="ALT3_mic_BITSTREAM0" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO09 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO9" start="0x5" />
+        <Enum description="Select mux mode: ALT2 mux port: PIT2_TRIGGER00 of instance: PIT2" name="ALT2_pit2_TRIGGER00" start="0x2" />
+        <Enum description="Select mux mode: ALT3 mux port: PDM_DATA0 of instance: PDM" name="ALT3_PDM_DATA0" start="0x3" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO09 of instance: GPIO6" name="ALT5_GPIO6_IO9" start="0x5" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO09 of instance: GPIO12" name="ALT10_gpio12_IO9" start="0xA" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -111552,10 +111239,10 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_LPSR_10 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_LPSR_10" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x28">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
-        <Enum description="Select mux mode: ALT0 mux port: JTAG_MUX_TRSTB of instance: JTAG_MUX" name="ALT0_jtag_mux_TRSTB" start="0" />
+        <Enum description="Select mux mode: ALT0 mux port: JTAG_TRSTB of instance: JTAG_MUX" name="ALT0_jtag_TRSTB" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: LPI2C6_SDA of instance: LPI2C6" name="ALT2_lpi2c6_SDA" start="0x2" />
-        <Enum description="Select mux mode: ALT3 mux port: MIC_BITSTREAM1 of instance: MIC" name="ALT3_mic_BITSTREAM1" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO10 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO10" start="0x5" />
+        <Enum description="Select mux mode: ALT3 mux port: PDM_DATA1 of instance: PDM" name="ALT3_PDM_DATA1" start="0x3" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO10 of instance: GPIO6" name="ALT5_GPIO6_IO10" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: LPUART12_TXD of instance: LPUART12" name="ALT8_lpuart12_TX" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO10 of instance: GPIO12" name="ALT10_gpio12_IO10" start="0xA" />
       </BitField>
@@ -111566,10 +111253,10 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_LPSR_11 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_LPSR_11" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x2C">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
-        <Enum description="Select mux mode: ALT0 mux port: JTAG_MUX_TDO of instance: JTAG_MUX" name="ALT0_jtag_mux_TDO" start="0" />
+        <Enum description="Select mux mode: ALT0 mux port: JTAG_TDO of instance: JTAG_MUX" name="ALT0_jtag_TDO" start="0" />
         <Enum description="Select mux mode: ALT2 mux port: LPI2C6_SCL of instance: LPI2C6" name="ALT2_lpi2c6_SCL" start="0x2" />
-        <Enum description="Select mux mode: ALT3 mux port: MIC_BITSTREAM2 of instance: MIC" name="ALT3_mic_BITSTREAM2" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO11 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO11" start="0x5" />
+        <Enum description="Select mux mode: ALT3 mux port: PDM_DATA2 of instance: PDM" name="ALT3_PDM_DATA2" start="0x3" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO11 of instance: GPIO6" name="ALT5_GPIO6_IO11" start="0x5" />
         <Enum description="Select mux mode: ALT7 mux port: ARM_TRACE_SWO of instance: ARM" name="ALT7_ARM_TRACE_SWO" start="0x7" />
         <Enum description="Select mux mode: ALT8 mux port: LPUART12_RXD of instance: LPUART12" name="ALT8_lpuart12_RX" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO11 of instance: GPIO12" name="ALT10_gpio12_IO11" start="0xA" />
@@ -111581,10 +111268,10 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_LPSR_12 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_LPSR_12" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x30">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
-        <Enum description="Select mux mode: ALT0 mux port: JTAG_MUX_TDI of instance: JTAG_MUX" name="ALT0_jtag_mux_TDI" start="0" />
-        <Enum description="Select mux mode: ALT1 mux port: PIT2_TRIGGER0 of instance: PIT2" name="ALT1_pit2_TRIGGER0" start="0x1" />
-        <Enum description="Select mux mode: ALT3 mux port: MIC_BITSTREAM3 of instance: MIC" name="ALT3_mic_BITSTREAM3" start="0x3" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO12 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO12" start="0x5" />
+        <Enum description="Select mux mode: ALT0 mux port: JTAG_TDI of instance: JTAG_MUX" name="ALT0_jtag_TDI" start="0" />
+        <Enum description="Select mux mode: ALT1 mux port: PIT2_TRIGGER00 of instance: PIT2" name="ALT1_pit2_TRIGGER00" start="0x1" />
+        <Enum description="Select mux mode: ALT3 mux port: PDM_DATA3 of instance: PDM" name="ALT3_PDM_DATA3" start="0x3" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO12 of instance: GPIO6" name="ALT5_GPIO6_IO12" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI5_SCK of instance: LPSPI5" name="ALT8_lpspi5_SCK" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO12 of instance: GPIO12" name="ALT10_gpio12_IO12" start="0xA" />
       </BitField>
@@ -111595,10 +111282,10 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_LPSR_13 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_LPSR_13" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x34">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
-        <Enum description="Select mux mode: ALT0 mux port: JTAG_MUX_MOD of instance: JTAG_MUX" name="ALT0_jtag_mux_MOD" start="0" />
-        <Enum description="Select mux mode: ALT1 mux port: MIC_BITSTREAM1 of instance: MIC" name="ALT1_mic_BITSTREAM1" start="0x1" />
-        <Enum description="Select mux mode: ALT2 mux port: PIT2_TRIGGER1 of instance: PIT2" name="ALT2_pit2_TRIGGER1" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO13 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO13" start="0x5" />
+        <Enum description="Select mux mode: ALT0 mux port: JTAG_MOD of instance: JTAG_MUX" name="ALT0_jtag_MOD" start="0" />
+        <Enum description="Select mux mode: ALT1 mux port: PDM_DATA1 of instance: PDM" name="ALT1_PDM_DATA1" start="0x1" />
+        <Enum description="Select mux mode: ALT2 mux port: PIT2_TRIGGER01 of instance: PIT2" name="ALT2_pit2_TRIGGER01" start="0x2" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO13 of instance: GPIO6" name="ALT5_GPIO6_IO13" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI5_PCS0 of instance: LPSPI5" name="ALT8_lpspi5_PCS0" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO13 of instance: GPIO12" name="ALT10_gpio12_IO13" start="0xA" />
       </BitField>
@@ -111609,10 +111296,10 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_LPSR_14 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_LPSR_14" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x38">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
-        <Enum description="Select mux mode: ALT0 mux port: JTAG_MUX_TCK of instance: JTAG_MUX/SWD_CLK" name="ALT0_jtag_mux_TCK" start="0" />
-        <Enum description="Select mux mode: ALT1 mux port: MIC_BITSTREAM2 of instance: MIC" name="ALT1_mic_BITSTREAM2" start="0x1" />
-        <Enum description="Select mux mode: ALT2 mux port: PIT2_TRIGGER2 of instance: PIT2" name="ALT2_pit2_TRIGGER2" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO14 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO14" start="0x5" />
+        <Enum description="Select mux mode: ALT0 mux port: JTAG_TCK of instance: JTAG_MUX/SWD_CLK" name="ALT0_jtag_TCK" start="0" />
+        <Enum description="Select mux mode: ALT1 mux port: PDM_DATA2 of instance: PDM" name="ALT1_PDM_DATA2" start="0x1" />
+        <Enum description="Select mux mode: ALT2 mux port: PIT2_TRIGGER02 of instance: PIT2" name="ALT2_pit2_TRIGGER02" start="0x2" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO14 of instance: GPIO6" name="ALT5_GPIO6_IO14" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI5_SOUT of instance: LPSPI5" name="ALT8_lpspi5_SDO" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO14 of instance: GPIO12" name="ALT10_gpio12_IO14" start="0xA" />
       </BitField>
@@ -111623,10 +111310,10 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_GPIO_LPSR_15 SW MUX Control Register" name="SW_MUX_CTL_PAD_GPIO_LPSR_15" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x3C">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="4" start="0">
-        <Enum description="Select mux mode: ALT0 mux port: JTAG_MUX_TMS of instance: JTAG_MUX/SWD_DIO" name="ALT0_jtag_mux_TMS" start="0" />
-        <Enum description="Select mux mode: ALT1 mux port: MIC_BITSTREAM3 of instance: MIC" name="ALT1_mic_BITSTREAM3" start="0x1" />
-        <Enum description="Select mux mode: ALT2 mux port: PIT2_TRIGGER3 of instance: PIT2" name="ALT2_pit2_TRIGGER3" start="0x2" />
-        <Enum description="Select mux mode: ALT5 mux port: GPIO_MUX6_IO15 of instance: GPIO_MUX6" name="ALT5_gpio_mux6_IO15" start="0x5" />
+        <Enum description="Select mux mode: ALT0 mux port: JTAG_TMS of instance: JTAG_MUX/SWD_DIO" name="ALT0_jtag_TMS" start="0" />
+        <Enum description="Select mux mode: ALT1 mux port: PDM_DATA3 of instance: PDM" name="ALT1_PDM_DATA3" start="0x1" />
+        <Enum description="Select mux mode: ALT2 mux port: PIT2_TRIGGER03 of instance: PIT2" name="ALT2_pit2_TRIGGER03" start="0x2" />
+        <Enum description="Select mux mode: ALT5 mux port: GPIO6_IO15 of instance: GPIO6" name="ALT5_GPIO6_IO15" start="0x5" />
         <Enum description="Select mux mode: ALT8 mux port: LPSPI5_SIN of instance: LPSPI5" name="ALT8_lpspi5_SDI" start="0x8" />
         <Enum description="Select mux mode: ALT10 mux port: GPIO12_IO15 of instance: GPIO12" name="ALT10_gpio12_IO15" start="0xA" />
       </BitField>
@@ -112213,25 +111900,25 @@
         <Enum description="Selecting Pad: GPIO_LPSR_10 for Mode: ALT8" name="SELECT_GPIO_LPSR_10_ALT8" start="0x2" />
       </BitField>
     </Register>
-    <Register access="Read/Write" description="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_0 DAISY Register" name="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_0" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xB4">
+    <Register access="Read/Write" description="PDM_DATA0 DAISY Register" name="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_0" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xB4">
       <BitField description="Selecting Pads Involved in Daisy Chain." name="DAISY" size="1" start="0">
         <Enum description="Selecting Pad: GPIO_LPSR_01 for Mode: ALT1" name="SELECT_GPIO_LPSR_01_ALT1" start="0" />
         <Enum description="Selecting Pad: GPIO_LPSR_09 for Mode: ALT3" name="SELECT_GPIO_LPSR_09_ALT3" start="0x1" />
       </BitField>
     </Register>
-    <Register access="Read/Write" description="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_1 DAISY Register" name="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_1" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xB8">
+    <Register access="Read/Write" description="PDM_DATA1 DAISY Register" name="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_1" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xB8">
       <BitField description="Selecting Pads Involved in Daisy Chain." name="DAISY" size="1" start="0">
         <Enum description="Selecting Pad: GPIO_LPSR_10 for Mode: ALT3" name="SELECT_GPIO_LPSR_10_ALT3" start="0" />
         <Enum description="Selecting Pad: GPIO_LPSR_13 for Mode: ALT1" name="SELECT_GPIO_LPSR_13_ALT1" start="0x1" />
       </BitField>
     </Register>
-    <Register access="Read/Write" description="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_2 DAISY Register" name="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_2" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xBC">
+    <Register access="Read/Write" description="PDM_DATA2 DAISY Register" name="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_2" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xBC">
       <BitField description="Selecting Pads Involved in Daisy Chain." name="DAISY" size="1" start="0">
         <Enum description="Selecting Pad: GPIO_LPSR_11 for Mode: ALT3" name="SELECT_GPIO_LPSR_11_ALT3" start="0" />
         <Enum description="Selecting Pad: GPIO_LPSR_14 for Mode: ALT1" name="SELECT_GPIO_LPSR_14_ALT1" start="0x1" />
       </BitField>
     </Register>
-    <Register access="Read/Write" description="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_3 DAISY Register" name="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_3" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xC0">
+    <Register access="Read/Write" description="PDM_DATA3 DAISY Register" name="MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_3" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0xC0">
       <BitField description="Selecting Pads Involved in Daisy Chain." name="DAISY" size="1" start="0">
         <Enum description="Selecting Pad: GPIO_LPSR_12 for Mode: ALT3" name="SELECT_GPIO_LPSR_12_ALT3" start="0" />
         <Enum description="Selecting Pad: GPIO_LPSR_15 for Mode: ALT1" name="SELECT_GPIO_LPSR_15_ALT1" start="0x1" />
@@ -118383,7 +118070,7 @@
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_WAKEUP_DIG SW MUX Control Register" name="SW_MUX_CTL_PAD_WAKEUP_DIG" reset_mask="0xFFFFFFFF" reset_value="0x5" size="4" start="+0x0">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="3" start="0">
         <Enum description="Select mux mode: ALT5 mux port: GPIO13_IO00 of instance: GPIO13" name="ALT5_gpio13_IO0" start="0x5" />
-        <Enum description="Select mux mode: ALT7 mux port: NMI_GLUE_NMI of instance: NMI_GLUE" name="ALT7_nmi_glue_NMI" start="0x7" />
+        <Enum description="Select mux mode: ALT7 mux port: NMI of instance: NMI_GLUE" name="ALT7_NMI" start="0x7" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
         <Enum description="Input Path is determined by functionality" name="DISABLED" start="0" />
@@ -118392,7 +118079,7 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_PMIC_ON_REQ_DIG SW MUX Control Register" name="SW_MUX_CTL_PAD_PMIC_ON_REQ_DIG" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x4">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="3" start="0">
-        <Enum description="Select mux mode: ALT0 mux port: SNVS_LP_PMIC_ON_REQ of instance: SNVS_LP" name="ALT0_snvs_lp_PMIC_ON_REQ" start="0" />
+        <Enum description="Select mux mode: ALT0 mux port: PMIC_ON_REQ of instance: SNVS_LP" name="ALT0_PMIC_ON_REQ" start="0" />
         <Enum description="Select mux mode: ALT5 mux port: GPIO13_IO01 of instance: GPIO13" name="ALT5_gpio13_IO1" start="0x5" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -118402,7 +118089,7 @@
     </Register>
     <Register access="Read/Write" description="SW_MUX_CTL_PAD_PMIC_STBY_REQ_DIG SW MUX Control Register" name="SW_MUX_CTL_PAD_PMIC_STBY_REQ_DIG" reset_mask="0xFFFFFFFF" reset_value="0" size="4" start="+0x8">
       <BitField description="MUX Mode Select Field." name="MUX_MODE" size="3" start="0">
-        <Enum description="Select mux mode: ALT0 mux port: CCM_PMIC_VSTBY_REQ of instance: CCM" name="ALT0_ccm_PMIC_VSTBY_REQ" start="0" />
+        <Enum description="Select mux mode: ALT0 mux port: PMIC_VSTBY_REQ of instance: CCM" name="ALT0_PMIC_VSTBY_REQ" start="0" />
         <Enum description="Select mux mode: ALT5 mux port: GPIO13_IO02 of instance: GPIO13" name="ALT5_gpio13_IO2" start="0x5" />
       </BitField>
       <BitField description="Software Input On Field." name="SION" size="1" start="4">
@@ -529984,11 +529671,8 @@
       <BitField name="Reserved68" size="1" start="20" />
       <BitField name="GPR" size="1" start="21" />
       <BitField name="LCDIFv2" size="1" start="23" />
-      <BitField name="MIPI_CSI" size="1" start="26" />
-      <BitField name="MIPI_DSI" size="1" start="27" />
-      <BitField name="GPU2D" size="1" start="28" />
       <BitField name="GPIO6_Combined_0_15" size="1" start="29" />
-      <BitField name="GPIO6_Combined_16_31" size="1" start="30" />
+      <BitField name="Reserved78" size="1" start="30" />
       <BitField name="DAC" size="1" start="31" />
     </Register>
     <Register description="Interrupt Set-Enable Register 2" name="NVIC_ISER2" start="0xE000E108">
@@ -530013,7 +529697,7 @@
       <BitField name="TMPSNS_LOW_HIGH" size="1" start="20" />
       <BitField name="TMPSNS_PANIC" size="1" start="21" />
       <BitField name="LPSR_LP8_BROWNOUT" size="1" start="22" />
-      <BitField name="LPSR_LP0_BROWNOUT" size="1" start="23" />
+      <BitField name="Reserved103" size="1" start="23" />
       <BitField name="ADC1" size="1" start="24" />
       <BitField name="ADC2" size="1" start="25" />
       <BitField name="USBPHY1" size="1" start="26" />
@@ -530190,11 +529874,8 @@
       <BitField name="Reserved68" size="1" start="20" />
       <BitField name="GPR" size="1" start="21" />
       <BitField name="LCDIFv2" size="1" start="23" />
-      <BitField name="MIPI_CSI" size="1" start="26" />
-      <BitField name="MIPI_DSI" size="1" start="27" />
-      <BitField name="GPU2D" size="1" start="28" />
       <BitField name="GPIO6_Combined_0_15" size="1" start="29" />
-      <BitField name="GPIO6_Combined_16_31" size="1" start="30" />
+      <BitField name="Reserved78" size="1" start="30" />
       <BitField name="DAC" size="1" start="31" />
     </Register>
     <Register description="Interrupt Clear-Enable Register 2" name="NVIC_ICER2" start="0xE000E188">
@@ -530219,7 +529900,7 @@
       <BitField name="TMPSNS_LOW_HIGH" size="1" start="20" />
       <BitField name="TMPSNS_PANIC" size="1" start="21" />
       <BitField name="LPSR_LP8_BROWNOUT" size="1" start="22" />
-      <BitField name="LPSR_LP0_BROWNOUT" size="1" start="23" />
+      <BitField name="Reserved103" size="1" start="23" />
       <BitField name="ADC1" size="1" start="24" />
       <BitField name="ADC2" size="1" start="25" />
       <BitField name="USBPHY1" size="1" start="26" />
@@ -530396,11 +530077,8 @@
       <BitField name="Reserved68" size="1" start="20" />
       <BitField name="GPR" size="1" start="21" />
       <BitField name="LCDIFv2" size="1" start="23" />
-      <BitField name="MIPI_CSI" size="1" start="26" />
-      <BitField name="MIPI_DSI" size="1" start="27" />
-      <BitField name="GPU2D" size="1" start="28" />
       <BitField name="GPIO6_Combined_0_15" size="1" start="29" />
-      <BitField name="GPIO6_Combined_16_31" size="1" start="30" />
+      <BitField name="Reserved78" size="1" start="30" />
       <BitField name="DAC" size="1" start="31" />
     </Register>
     <Register description="Interrupt Set-Pending Register 2" name="NVIC_ISPR2" start="0xE000E208">
@@ -530425,7 +530103,7 @@
       <BitField name="TMPSNS_LOW_HIGH" size="1" start="20" />
       <BitField name="TMPSNS_PANIC" size="1" start="21" />
       <BitField name="LPSR_LP8_BROWNOUT" size="1" start="22" />
-      <BitField name="LPSR_LP0_BROWNOUT" size="1" start="23" />
+      <BitField name="Reserved103" size="1" start="23" />
       <BitField name="ADC1" size="1" start="24" />
       <BitField name="ADC2" size="1" start="25" />
       <BitField name="USBPHY1" size="1" start="26" />
@@ -530602,11 +530280,8 @@
       <BitField name="Reserved68" size="1" start="20" />
       <BitField name="GPR" size="1" start="21" />
       <BitField name="LCDIFv2" size="1" start="23" />
-      <BitField name="MIPI_CSI" size="1" start="26" />
-      <BitField name="MIPI_DSI" size="1" start="27" />
-      <BitField name="GPU2D" size="1" start="28" />
       <BitField name="GPIO6_Combined_0_15" size="1" start="29" />
-      <BitField name="GPIO6_Combined_16_31" size="1" start="30" />
+      <BitField name="Reserved78" size="1" start="30" />
       <BitField name="DAC" size="1" start="31" />
     </Register>
     <Register description="Interrupt Clear-Pending Register 2" name="NVIC_ICPR2" start="0xE000E288">
@@ -530631,7 +530306,7 @@
       <BitField name="TMPSNS_LOW_HIGH" size="1" start="20" />
       <BitField name="TMPSNS_PANIC" size="1" start="21" />
       <BitField name="LPSR_LP8_BROWNOUT" size="1" start="22" />
-      <BitField name="LPSR_LP0_BROWNOUT" size="1" start="23" />
+      <BitField name="Reserved103" size="1" start="23" />
       <BitField name="ADC1" size="1" start="24" />
       <BitField name="ADC2" size="1" start="25" />
       <BitField name="USBPHY1" size="1" start="26" />
@@ -530808,11 +530483,8 @@
       <BitField name="Reserved68" size="1" start="20" />
       <BitField name="GPR" size="1" start="21" />
       <BitField name="LCDIFv2" size="1" start="23" />
-      <BitField name="MIPI_CSI" size="1" start="26" />
-      <BitField name="MIPI_DSI" size="1" start="27" />
-      <BitField name="GPU2D" size="1" start="28" />
       <BitField name="GPIO6_Combined_0_15" size="1" start="29" />
-      <BitField name="GPIO6_Combined_16_31" size="1" start="30" />
+      <BitField name="Reserved78" size="1" start="30" />
       <BitField name="DAC" size="1" start="31" />
     </Register>
     <Register access="ReadOnly" description="Interrupt Active Bit Register 2" name="NVIC_IABR2" start="0xE000E308">
@@ -530837,7 +530509,7 @@
       <BitField name="TMPSNS_LOW_HIGH" size="1" start="20" />
       <BitField name="TMPSNS_PANIC" size="1" start="21" />
       <BitField name="LPSR_LP8_BROWNOUT" size="1" start="22" />
-      <BitField name="LPSR_LP0_BROWNOUT" size="1" start="23" />
+      <BitField name="Reserved103" size="1" start="23" />
       <BitField name="ADC1" size="1" start="24" />
       <BitField name="ADC2" size="1" start="25" />
       <BitField name="USBPHY1" size="1" start="26" />
@@ -531039,14 +530711,10 @@
       <BitField name="GPR" size="4" start="12" />
       <BitField name="LCDIFv2" size="4" start="28" />
     </Register>
-    <Register description="Interrupt Priority Register 14" name="NVIC_IPR14" start="0xE000E438">
-      <BitField name="MIPI_CSI" size="4" start="20" />
-      <BitField name="MIPI_DSI" size="4" start="28" />
-    </Register>
+    <Register description="Interrupt Priority Register 14" name="NVIC_IPR14" start="0xE000E438" />
     <Register description="Interrupt Priority Register 15" name="NVIC_IPR15" start="0xE000E43C">
-      <BitField name="GPU2D" size="4" start="4" />
       <BitField name="GPIO6_Combined_0_15" size="4" start="12" />
-      <BitField name="GPIO6_Combined_16_31" size="4" start="20" />
+      <BitField name="Reserved78" size="4" start="20" />
       <BitField name="DAC" size="4" start="28" />
     </Register>
     <Register description="Interrupt Priority Register 16" name="NVIC_IPR16" start="0xE000E440">
@@ -531081,7 +530749,7 @@
       <BitField name="TMPSNS_LOW_HIGH" size="4" start="4" />
       <BitField name="TMPSNS_PANIC" size="4" start="12" />
       <BitField name="LPSR_LP8_BROWNOUT" size="4" start="20" />
-      <BitField name="LPSR_LP0_BROWNOUT" size="4" start="28" />
+      <BitField name="Reserved103" size="4" start="28" />
     </Register>
     <Register description="Interrupt Priority Register 22" name="NVIC_IPR22" start="0xE000E458">
       <BitField name="ADC1" size="4" start="4" />
