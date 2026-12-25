@@ -1,5 +1,5 @@
 <!DOCTYPE CrossStudio_Package_Description_File>
-<package crossstudio_versions="8:4.8-" version="4.4.3" dependencies="CMSIS" cpu_family="iMXRT" author="Rowley Associates Ltd" name="iMXRT" cpu_manufacturer="NXP" build_version="crossworks_v4" >
+<package crossstudio_versions="8:5.5.0-" version="4.4.3" dependencies="CMSIS_6_Core" cpu_family="iMXRT" author="Rowley Associates Ltd" name="iMXRT" cpu_manufacturer="NXP" build_version="crossworks_v4" >
 	<group title="System Solutions">
 		<file title="iMXRT Loader Solution" file_name="$(TargetsDir)/iMXRT/Loader/Loader.hzp"/>
 		<file title="iMXRT Loader2 Solution" file_name="$(TargetsDir)/iMXRT/Loader2/Loader.hzp"/>
