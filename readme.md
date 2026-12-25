@@ -40,8 +40,17 @@ Support for the iMXRT500 is prepared - CMSIS files, memory map, register descrip
 
 ## Build and Install
 
-The Package is provided unpacked and has to be packed before it can be installed. For this open the Project File located in the root of the project with the Crossworks IDE (File imxrt.hzp). Then “compile" it like a normal project (Build -> Build iMXRT). This will create the CPU-Support package in the root-Folder of the project (-> iMXRT.hzq).
-To install the new created package, go to Tools -> Packages -> Manually Install Packages and choose the new File.
+The package is provided unpacked and has to be packed before it can be installed. Run `Build.sh` from a Bash shell to build the loader, clean the generated files and create the CPU support package automatically:
+
+```bash
+./Build.sh "C:/Program Files/Rowley CrossWorks for ARM 5.6"
+```
+
+The optional parameter must be the directory of the CrossWorks installation. The script checks that the directory contains `bin/crossbuild` or `bin/crossbuild.exe`. If no parameter is supplied, it uses `C:/Program Files/Rowley CrossWorks for ARM 5.6` by default. The generated package is written to `iMXRT.hzq` in the project root.
+
+The package can also be built manually by opening `iMXRT.hzp` in the CrossWorks IDE and building the `iMXRT` project.
+
+To install the newly created package, go to Tools -> Packages -> Manually Install Packages and choose the new file.
 ![Package Manager](./doc/Menu_PackageManagerManual.png)  
 :grey_exclamation: Uninstall a possibly already existing iMXRT-CPU-Support package before installing the new one. The Folder Structure and the predefined macros are different, those packages are not compatible to each other. :grey_exclamation:
 
